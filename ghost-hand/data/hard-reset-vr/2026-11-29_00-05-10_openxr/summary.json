@@ -1,0 +1,27 @@
+{
+ "game": "hard-reset-vr",
+ "runtime": "openxr",
+ "frames": 23628,
+ "seconds": 256.44,
+ "frames_per_s": 92.1,
+ "hands": {
+  "L": {
+   "frames": 13094,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.0
+  },
+  "R": {
+   "frames": 13094,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.0
+  }
+ },
+ "jumps": [],
+ "tracking": [],
+ "attempts": [],
+ "quality": "suspect",
+ "verdict": "Numbers not to be trusted: the game's hand and the controller were the same point all session, so the mod logged one value twice; nothing here says where the game drew the hand. The hands followed cleanly: no jumps, no lost tracking, no lag.",
+ "file": "hard-reset-vr_20261129-000052.ghl"
+}
