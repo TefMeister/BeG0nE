@@ -1,0 +1,56 @@
+{
+ "game": "the-darkness-vr",
+ "runtime": "openxr-sim",
+ "frames": 2252,
+ "seconds": 38.31,
+ "frames_per_s": 58.8,
+ "hands": {
+  "L": {
+   "frames": 1663,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 10.1202,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 1663,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 11.5677,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 0.16,
+   "side": "L",
+   "who": "game",
+   "m": 2.013
+  },
+  {
+   "t": 0.16,
+   "side": "R",
+   "who": "game",
+   "m": 2.3
+  },
+  {
+   "t": 13.745,
+   "side": "L",
+   "who": "controller",
+   "m": 0.074
+  },
+  {
+   "t": 13.745,
+   "side": "R",
+   "who": "controller",
+   "m": 0.074
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's hand jumped 2 times while the controller was calm; a controller jumped 2 times (tracking glitches).",
+ "file": "the-darkness-vr_20261130-225503.ghl"
+}
