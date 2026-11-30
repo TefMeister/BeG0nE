@@ -1,6 +1,6 @@
 # What the numbers say about jittery and smooth VR cameras
 
-Rebuilt 2026-11-29 01:48 from 174 sessions boiled down to 36 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
+Rebuilt 2026-11-30 01:09 from 186 sessions boiled down to 36 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
 
 ## Across every game, headset simulator
 
@@ -72,10 +72,12 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 | id | label | where | seen | games | camera writes per picture | pose reads per picture | pictures that went out with an unchanged camera | pose reads identical to the one before | pictures whose camera matches the pose before last | age of the pose when the camera was written (ms) | pictures a second | checker said |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `bf52fd0b10` | unlabelled | VR, headset or simulator not recorded | 7 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 70 | JITTER |
+| `bf52fd0b10` | unlabelled | VR, headset or simulator not recorded | 8 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 70 | JITTER |
 | `96a5808884` | unlabelled | VR, headset or simulator not recorded | 6 | visceral-re8-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 70 | JITTER |
-| `6c1a63c27b` | unlabelled | VR, headset or simulator not recorded | 3 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.2 | 0 | 70 | JITTER |
+| `6c1a63c27b` | unlabelled | VR, headset or simulator not recorded | 5 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.2 | 0 | 70 | JITTER |
+| `36b17cb6a5` | unlabelled | real headset | 2 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 60 | JITTER |
 | `7567440f0f` | unlabelled | VR, headset or simulator not recorded | 2 | visceral-re8-vr | 1 | 1 | 0.05 | 0 | 0.3 | 0 | 70 | JITTER |
+| `c5d0fc3461` | unlabelled | real headset | 2 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 55 | JITTER |
 | `1355201647` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 1.15 | 1 | 1 | 0 | 2 | 55 | JITTER |
 | `13603247e5` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 1.05 | 1 | 1 | 0 | 2 | 60 | JITTER |
 | `14fbae90c7` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 1.45 | 1 | 0.75 | 0.75 | 0 | 8 | 60 | JITTER |
@@ -85,7 +87,6 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 | `33a9744571` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 1 | 0 | 0 | 0 | 4 | 60 | JITTER |
 | `33ce525ad0` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 1 | 0 | 0.4 | 0 | 70 | JITTER |
 | `357161c1f2` | unlabelled | headset simulator | 1 | the-darkness-vr | 1 | 1 | 1 | 1 | 0 | 0 | 90 | JITTER |
-| `36b17cb6a5` | unlabelled | real headset | 1 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 60 | JITTER |
 | `3e083d692f` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 1.7 | 1 | 1 | 1 | 0.5 | 6 | 90 | JITTER |
 | `4fd84f808f` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 2 | 1 | 1 | 1 | 0 | 4 | 60 | JITTER |
 | `53feda5d6f` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 0.05 | 0 | 0.2 | 0 | 70 | JITTER |
@@ -98,7 +99,6 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 | `9b651f93fc` | unlabelled | VR, headset or simulator not recorded | 1 | alice-madness-returns-vr | 0.25 | 1 | 1 | 1 | 0 | 10 | 60 | JITTER |
 | `b0523ef79f` | unlabelled | real headset | 1 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 65 | JITTER |
 | `bdbaf5b39c` | unlabelled | VR, headset or simulator not recorded | 1 | alan-wake-vr | 1.15 | 1 | 0.2 | 0 | 0.5 | 8 | 70 | JITTER |
-| `c5d0fc3461` | unlabelled | real headset | 1 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 55 | JITTER |
 | `cc0583d319` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 1.15 | 1 | 1 | 1 | 1 | 8 | 60 | JITTER |
 | `cd363d8de5` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 1.05 | 1 | 1 | 0 | 2 | 55 | JITTER |
 | `cdf605f801` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 0.5 | 1 | 1 | 0.5 | 6 | 175 | JITTER |
