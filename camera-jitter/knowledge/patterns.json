@@ -152,6 +152,32 @@
     "verdict": "JITTER"
    }
   },
+  "27fb069e4c": {
+   "causes": [
+    "98% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-01",
+   "games": {
+    "the-darkness-vr": [
+     "2026-12-01_00-05-46_openxr-sim",
+     "2026-12-01_00-08-54_openxr-sim"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-01",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 1.0,
+    "lag_share": 0.0,
+    "pictures_per_s": 60.0,
+    "place": "simulator",
+    "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 1.0,
+    "verdict": "JITTER"
+   }
+  },
   "33a9744571": {
    "causes": [
     "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
@@ -275,6 +301,31 @@
     "pose_age_ms": 6.0,
     "pose_per_picture": 1.0,
     "stale_pose_share": 1.0,
+    "verdict": "JITTER"
+   }
+  },
+  "47388223ab": {
+   "causes": [
+    "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-01",
+   "games": {
+    "the-darkness-vr": [
+     "2026-12-01_01-45-15_openxr-headset"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-01",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 0.05,
+    "lag_share": 0.3,
+    "pictures_per_s": 55.0,
+    "place": "headset",
+    "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 0.05,
     "verdict": "JITTER"
    }
   },
@@ -586,6 +637,31 @@
     "pose_age_ms": 10.0,
     "pose_per_picture": 1.0,
     "stale_pose_share": 1.0,
+    "verdict": "JITTER"
+   }
+  },
+  "a59d640404": {
+   "causes": [
+    "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-01",
+   "games": {
+    "the-darkness-vr": [
+     "2026-12-01_01-22-35_openxr-headset"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-01",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 0.05,
+    "lag_share": 0.3,
+    "pictures_per_s": 50.0,
+    "place": "headset",
+    "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 0.05,
     "verdict": "JITTER"
    }
   },
@@ -1856,6 +1932,106 @@
   "2026-11-30_01-08-32_openxr-headset": {
    "game": "the-darkness-vr",
    "pattern": "36b17cb6a5",
+   "runtime": "openxr-headset"
+  },
+  "2026-11-30_21-45-04_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_21-53-34_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_22-11-06_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_22-15-01_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_22-33-08_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_22-53-13_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_22-55-41_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_23-30-12_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_23-37-07_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_23-41-21_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_23-49-45_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_23-53-07_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-11-30_23-55-49_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-12-01_00-02-28_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-12-01_00-05-46_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": "27fb069e4c",
+   "runtime": "openxr-sim"
+  },
+  "2026-12-01_00-08-54_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": "27fb069e4c",
+   "runtime": "openxr-sim"
+  },
+  "2026-12-01_00-11-41_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-12-01_00-14-06_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-12-01_01-22-35_openxr-headset": {
+   "game": "the-darkness-vr",
+   "pattern": "a59d640404",
+   "runtime": "openxr-headset"
+  },
+  "2026-12-01_01-45-15_openxr-headset": {
+   "game": "the-darkness-vr",
+   "pattern": "47388223ab",
    "runtime": "openxr-headset"
   }
  },
