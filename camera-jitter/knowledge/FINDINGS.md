@@ -1,6 +1,6 @@
 # What the numbers say about jittery and smooth VR cameras
 
-Rebuilt 2026-12-01 09:23 from 207 sessions boiled down to 39 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
+Rebuilt 2026-12-01 23:42 from 212 sessions boiled down to 41 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
 
 ## Across every game, headset simulator
 
@@ -34,7 +34,7 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 ## Across every game, VR, headset or simulator not recorded
 
-27 patterns: 27 jittery, 0 smooth, 0 contradictory, 27 unlabelled.
+29 patterns: 29 jittery, 0 smooth, 0 contradictory, 29 unlabelled.
 
 Nothing to compare yet: it needs at least one labelled jittery and one labelled smooth pattern.
 
@@ -64,7 +64,7 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 ## visceral-re8-vr, VR, headset or simulator not recorded
 
-9 patterns: 9 jittery, 0 smooth, 0 contradictory, 9 unlabelled.
+11 patterns: 11 jittery, 0 smooth, 0 contradictory, 11 unlabelled.
 
 Nothing to compare yet: it needs at least one labelled jittery and one labelled smooth pattern.
 
@@ -72,8 +72,8 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 | id | label | where | seen | games | camera writes per picture | pose reads per picture | pictures that went out with an unchanged camera | pose reads identical to the one before | pictures whose camera matches the pose before last | age of the pose when the camera was written (ms) | pictures a second | checker said |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `96a5808884` | unlabelled | VR, headset or simulator not recorded | 9 | visceral-re8-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 70 | JITTER |
 | `bf52fd0b10` | unlabelled | VR, headset or simulator not recorded | 8 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 70 | JITTER |
-| `96a5808884` | unlabelled | VR, headset or simulator not recorded | 6 | visceral-re8-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 70 | JITTER |
 | `6c1a63c27b` | unlabelled | VR, headset or simulator not recorded | 5 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.2 | 0 | 70 | JITTER |
 | `27fb069e4c` | unlabelled | headset simulator | 2 | the-darkness-vr | 1 | 1 | 1 | 1 | 0 | 0 | 60 | JITTER |
 | `36b17cb6a5` | unlabelled | real headset | 2 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 60 | JITTER |
@@ -106,8 +106,10 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 | `cd363d8de5` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 1.05 | 1 | 1 | 0 | 2 | 55 | JITTER |
 | `cdf605f801` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 0.5 | 1 | 1 | 0.5 | 6 | 175 | JITTER |
 | `da8645791e` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 2 | 1 | 0.15 | 0 | 0.8 | 8 | 70 | JITTER |
+| `db933ed768` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 0.05 | 0 | 0.3 | 0 | 65 | JITTER |
 | `de5015242c` | unlabelled | VR, headset or simulator not recorded | 1 | psychonauts-vr | 1 | 1 | 1 | 1 | 0 | 10 | 60 | JITTER |
 | `e5a43b867f` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 1.4 | 1 | 0.8 | 0.8 | 0.9 | 6 | 60 | JITTER |
 | `f273af45fa` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 1.6 | 1 | 0.2 | 0.1 | 0 | 10 | 65 | JITTER |
 | `f3f41c5656` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 189 | 1 | 0.15 | 0 | 0.1 | 8 | 70 | JITTER |
+| `f5df67747d` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.4 | 0 | 70 | JITTER |
 | `fd3a0cb673` | unlabelled | VR, headset or simulator not recorded | 1 | psychonauts-vr | 0.9 | 1 | 1 | 1 | 0.5 | 8 | 60 | JITTER |
