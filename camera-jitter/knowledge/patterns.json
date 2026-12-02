@@ -534,6 +534,33 @@
     "verdict": "JITTER"
    }
   },
+  "8512cfa996": {
+   "causes": [
+    "the pose itself stepped (the runtime or the head input, not the game): in 8 of 8 jittery seconds the camera held about as often as the pose repeated",
+    "98% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-02",
+   "games": {
+    "the-darkness-vr": [
+     "2026-12-02_18-17-33_openxr-sim",
+     "2026-12-02_18-24-31_openxr-sim"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-02",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 1.0,
+    "lag_share": 0.0,
+    "pictures_per_s": 75.0,
+    "place": "simulator",
+    "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 1.0,
+    "verdict": "JITTER"
+   }
+  },
   "8ebb906ef1": {
    "causes": [
     "98% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
@@ -2116,6 +2143,46 @@
    "game": "visceral-re8-vr",
    "pattern": "96a5808884",
    "runtime": "openxr"
+  },
+  "2026-12-02_17-38-51_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-02_17-43-28_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-02_18-17-33_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": "8512cfa996",
+   "runtime": "openxr-sim"
+  },
+  "2026-12-02_18-24-31_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": "8512cfa996",
+   "runtime": "openxr-sim"
+  },
+  "2026-12-02_19-38-21_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-12-02_19-44-43_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-12-02_19-48-34_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
+  },
+  "2026-12-02_20-47-51_openxr-sim": {
+   "game": "the-darkness-vr",
+   "pattern": null,
+   "runtime": "openxr-sim"
   }
  },
  "version": 1
