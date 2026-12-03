@@ -1,6 +1,6 @@
 # What the numbers say about jittery and smooth VR cameras
 
-Rebuilt 2026-12-02 20:48 from 220 sessions boiled down to 42 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
+Rebuilt 2026-12-03 14:22 from 239 sessions boiled down to 43 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
 
 ## Across every game, headset simulator
 
@@ -34,7 +34,7 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 ## Across every game, VR, headset or simulator not recorded
 
-29 patterns: 29 jittery, 0 smooth, 0 contradictory, 29 unlabelled.
+30 patterns: 30 jittery, 0 smooth, 0 contradictory, 30 unlabelled.
 
 Nothing to compare yet: it needs at least one labelled jittery and one labelled smooth pattern.
 
@@ -56,6 +56,12 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 Nothing to compare yet: it needs at least one labelled jittery and one labelled smooth pattern.
 
+## prototype-vr, VR, headset or simulator not recorded
+
+1 patterns: 1 jittery, 0 smooth, 0 contradictory, 1 unlabelled.
+
+Nothing to compare yet: it needs at least one labelled jittery and one labelled smooth pattern.
+
 ## psychonauts-vr, VR, headset or simulator not recorded
 
 3 patterns: 3 jittery, 0 smooth, 0 contradictory, 3 unlabelled.
@@ -72,13 +78,14 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 | id | label | where | seen | games | camera writes per picture | pose reads per picture | pictures that went out with an unchanged camera | pose reads identical to the one before | pictures whose camera matches the pose before last | age of the pose when the camera was written (ms) | pictures a second | checker said |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `bf52fd0b10` | unlabelled | VR, headset or simulator not recorded | 10 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 70 | JITTER |
 | `96a5808884` | unlabelled | VR, headset or simulator not recorded | 9 | visceral-re8-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 70 | JITTER |
-| `bf52fd0b10` | unlabelled | VR, headset or simulator not recorded | 8 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 70 | JITTER |
 | `6c1a63c27b` | unlabelled | VR, headset or simulator not recorded | 5 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.2 | 0 | 70 | JITTER |
-| `27fb069e4c` | unlabelled | headset simulator | 2 | the-darkness-vr | 1 | 1 | 1 | 1 | 0 | 0 | 60 | JITTER |
+| `27fb069e4c` | unlabelled | headset simulator | 3 | the-darkness-vr | 1 | 1 | 1 | 1 | 0 | 0 | 60 | JITTER |
 | `36b17cb6a5` | unlabelled | real headset | 2 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 60 | JITTER |
 | `7567440f0f` | unlabelled | VR, headset or simulator not recorded | 2 | visceral-re8-vr | 1 | 1 | 0.05 | 0 | 0.3 | 0 | 70 | JITTER |
 | `8512cfa996` | unlabelled | headset simulator | 2 | the-darkness-vr | 1 | 1 | 1 | 1 | 0 | 0 | 75 | JITTER |
+| `a59d640404` | unlabelled | real headset | 2 | the-darkness-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 50 | JITTER |
 | `c5d0fc3461` | unlabelled | real headset | 2 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 55 | JITTER |
 | `1355201647` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 1.15 | 1 | 1 | 0 | 2 | 55 | JITTER |
 | `13603247e5` | unlabelled | headset simulator | 1 | mad-max-vr | 1 | 1.05 | 1 | 1 | 0 | 2 | 60 | JITTER |
@@ -100,7 +107,6 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 | `8ebb906ef1` | unlabelled | VR, headset or simulator not recorded | 1 | psychonauts-vr | 1 | 1 | 1 | 1 | 0.5 | 8 | 60 | JITTER |
 | `90897fb697` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 65 | JITTER |
 | `9b651f93fc` | unlabelled | VR, headset or simulator not recorded | 1 | alice-madness-returns-vr | 0.25 | 1 | 1 | 1 | 0 | 10 | 60 | JITTER |
-| `a59d640404` | unlabelled | real headset | 1 | the-darkness-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 50 | JITTER |
 | `b0523ef79f` | unlabelled | real headset | 1 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 65 | JITTER |
 | `bdbaf5b39c` | unlabelled | VR, headset or simulator not recorded | 1 | alan-wake-vr | 1.15 | 1 | 0.2 | 0 | 0.5 | 8 | 70 | JITTER |
 | `cc0583d319` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 1.15 | 1 | 1 | 1 | 1 | 8 | 60 | JITTER |
@@ -113,4 +119,5 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 | `f273af45fa` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 1.6 | 1 | 0.2 | 0.1 | 0 | 10 | 65 | JITTER |
 | `f3f41c5656` | unlabelled | VR, headset or simulator not recorded | 1 | hard-reset-vr | 189 | 1 | 0.15 | 0 | 0.1 | 8 | 70 | JITTER |
 | `f5df67747d` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.4 | 0 | 70 | JITTER |
+| `f93b5e5b35` | unlabelled | VR, headset or simulator not recorded | 1 | prototype-vr | 6.6 | 1 | 1 | 1 | 0.1 | 6 | 90 | JITTER |
 | `fd3a0cb673` | unlabelled | VR, headset or simulator not recorded | 1 | psychonauts-vr | 0.9 | 1 | 1 | 1 | 0.5 | 8 | 60 | JITTER |
