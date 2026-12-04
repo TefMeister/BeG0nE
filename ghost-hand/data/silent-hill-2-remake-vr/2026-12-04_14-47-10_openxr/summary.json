@@ -1,0 +1,93 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 61755,
+ "seconds": 756.33,
+ "frames_per_s": 81.7,
+ "hands": {
+  "L": {
+   "frames": 58561,
+   "usual_m": 0.1164,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.9192
+  },
+  "R": {
+   "frames": 58561,
+   "usual_m": 0.2181,
+   "wander_p95_m": 0.0533,
+   "wander_max_m": 1.083,
+   "lag_frames": 1,
+   "lag_ms": 12.2
+  }
+ },
+ "jumps": [
+  {
+   "t": 0.516,
+   "side": "L",
+   "who": "controller",
+   "m": 1.457
+  },
+  {
+   "t": 0.516,
+   "side": "R",
+   "who": "controller",
+   "m": 1.457
+  },
+  {
+   "t": 65.88,
+   "side": "L",
+   "who": "game",
+   "m": 1.078
+  },
+  {
+   "t": 65.88,
+   "side": "R",
+   "who": "game",
+   "m": 1.099
+  },
+  {
+   "t": 241.393,
+   "side": "R",
+   "who": "controller",
+   "m": 0.255
+  },
+  {
+   "t": 244.419,
+   "side": "R",
+   "who": "controller",
+   "m": 0.332
+  },
+  {
+   "t": 362.467,
+   "side": "R",
+   "who": "controller",
+   "m": 0.099
+  },
+  {
+   "t": 451.628,
+   "side": "R",
+   "who": "controller",
+   "m": 0.192
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.0,
+   "side": "L",
+   "s": 0.515,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.0,
+   "side": "R",
+   "s": 0.515,
+   "hands_m": 0.0,
+   "stacked": true
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's right hand trails the controller by 1 frames (12.2 ms); the game's right hand wanders up to 5.3 cm from its usual place; the game's hand jumped 2 times while the controller was calm; a controller jumped 6 times (tracking glitches); tracking lost 2 times, 2 with the hands stacked (occlusion).",
+ "file": "silent-hill-2-remake-vr_20261204-143434.ghl"
+}
