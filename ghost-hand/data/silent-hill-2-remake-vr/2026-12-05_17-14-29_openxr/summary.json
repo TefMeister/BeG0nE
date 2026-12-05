@@ -1,0 +1,80 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 4635,
+ "seconds": 128.59,
+ "frames_per_s": 36.0,
+ "set_down_s": 110.7,
+ "hands": {},
+ "jumps": [
+  {
+   "t": 0.939,
+   "side": "L",
+   "who": "controller",
+   "m": 0.562
+  },
+  {
+   "t": 0.939,
+   "side": "R",
+   "who": "controller",
+   "m": 0.503
+  },
+  {
+   "t": 8.07,
+   "side": "R",
+   "who": "controller",
+   "m": 0.499
+  },
+  {
+   "t": 10.34,
+   "side": "R",
+   "who": "controller",
+   "m": 0.494
+  },
+  {
+   "t": 18.681,
+   "side": "L",
+   "who": "controller",
+   "m": 0.131
+  },
+  {
+   "t": 18.762,
+   "side": "L",
+   "who": "controller",
+   "m": 0.115
+  },
+  {
+   "t": 22.721,
+   "side": "L",
+   "who": "controller",
+   "m": 0.103
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.0,
+   "side": "L",
+   "s": 0.939,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.0,
+   "side": "R",
+   "s": 0.939,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 8.07,
+   "side": "R",
+   "s": 2.271,
+   "hands_m": 0.559,
+   "stacked": false
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "a controller jumped 7 times (tracking glitches); tracking lost 3 times, 2 with the hands stacked (occlusion). (111 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261205-171220.ghl"
+}
