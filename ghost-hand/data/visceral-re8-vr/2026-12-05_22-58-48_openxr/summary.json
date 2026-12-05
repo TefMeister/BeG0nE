@@ -1,0 +1,45 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 14224,
+ "seconds": 209.68,
+ "frames_per_s": 67.8,
+ "set_down_s": 202.3,
+ "hands": {
+  "L": {
+   "frames": 396,
+   "usual_m": 0.0807,
+   "wander_p95_m": 0.387,
+   "wander_max_m": 0.6431,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 396,
+   "usual_m": 0.0807,
+   "wander_p95_m": 0.427,
+   "wander_max_m": 0.696,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 208.331,
+   "side": "L",
+   "who": "game",
+   "m": 0.502
+  },
+  {
+   "t": 208.331,
+   "side": "R",
+   "who": "game",
+   "m": 0.466
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand wanders up to 38.7 cm from its usual place; the game's right hand wanders up to 42.7 cm from its usual place; the game's hand jumped 2 times while the controller was calm. (202 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261205-225518.ghl"
+}
