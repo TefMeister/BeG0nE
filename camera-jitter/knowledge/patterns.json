@@ -101,6 +101,32 @@
     "verdict": "JITTER"
    }
   },
+  "16936dbe2f": {
+   "causes": [
+    "the pose itself stepped (the runtime or the head input, not the game): in 41 of 41 jittery seconds the camera held about as often as the pose repeated",
+    "72% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-05",
+   "games": {
+    "visceral-re8-vr": [
+     "2026-12-05_23-13-31_openxr"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-05",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 0.7,
+    "lag_share": 0.2,
+    "pictures_per_s": 60.0,
+    "place": "unknown",
+    "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 0.7,
+    "verdict": "JITTER"
+   }
+  },
   "18732c3fcd": {
    "causes": [
     "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
@@ -430,6 +456,56 @@
     "verdict": "JITTER"
    }
   },
+  "5b070ac22c": {
+   "causes": [
+    "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-05",
+   "games": {
+    "prototype-vr": [
+     "2026-12-05_21-11-42_openxr"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-05",
+   "values": {
+    "camera_per_picture": 4.85,
+    "held_share": 0.25,
+    "lag_share": 0.5,
+    "pictures_per_s": 90.0,
+    "place": "unknown",
+    "pose_age_ms": 6.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 0.0,
+    "verdict": "JITTER"
+   }
+  },
+  "5ceaaf1dc1": {
+   "causes": [
+    "the pose is read 0.51 times per picture: less often than pictures are drawn"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-05",
+   "games": {
+    "mad-max-vr": [
+     "2026-12-05_19-01-46_openxr-virtualdesktopxr"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-05",
+   "values": {
+    "camera_per_picture": 1.05,
+    "held_share": 0.5,
+    "lag_share": 0.1,
+    "pictures_per_s": 175.0,
+    "place": "headset",
+    "pose_age_ms": 6.0,
+    "pose_per_picture": 0.5,
+    "stale_pose_share": 0.0,
+    "verdict": "JITTER"
+   }
+  },
   "6c1a63c27b": {
    "causes": [
     "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
@@ -454,6 +530,31 @@
     "pictures_per_s": 70.0,
     "place": "unknown",
     "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 0.0,
+    "verdict": "JITTER"
+   }
+  },
+  "6d791b41c4": {
+   "causes": [
+    "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-05",
+   "games": {
+    "prototype-vr": [
+     "2026-12-05_18-44-38_openxr"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-05",
+   "values": {
+    "camera_per_picture": 5.4,
+    "held_share": 0.25,
+    "lag_share": 0.4,
+    "pictures_per_s": 90.0,
+    "place": "unknown",
+    "pose_age_ms": 6.0,
     "pose_per_picture": 1.0,
     "stale_pose_share": 0.0,
     "verdict": "JITTER"
@@ -2348,6 +2449,71 @@
    "game": "mad-max-vr",
    "pattern": null,
    "runtime": "openxr-openxr-simulator-runtime"
+  },
+  "2026-12-05_18-39-36_openxr": {
+   "game": "prototype-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-05_18-44-38_openxr": {
+   "game": "prototype-vr",
+   "pattern": "6d791b41c4",
+   "runtime": "openxr"
+  },
+  "2026-12-05_19-01-46_openxr-virtualdesktopxr": {
+   "game": "mad-max-vr",
+   "pattern": "5ceaaf1dc1",
+   "runtime": "openxr-virtualdesktopxr"
+  },
+  "2026-12-05_19-20-50_openxr": {
+   "game": "prototype-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-05_19-31-09_openxr": {
+   "game": "prototype-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-05_20-03-24_openxr-openxr-simulator-runtime": {
+   "game": "mad-max-vr",
+   "pattern": null,
+   "runtime": "openxr-openxr-simulator-runtime"
+  },
+  "2026-12-05_20-34-34_openxr": {
+   "game": "prototype-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-05_21-11-42_openxr": {
+   "game": "prototype-vr",
+   "pattern": "5b070ac22c",
+   "runtime": "openxr"
+  },
+  "2026-12-05_22-54-15_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-05_22-54-16_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-05_22-58-48_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-05_23-13-31_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": "16936dbe2f",
+   "runtime": "openxr"
+  },
+  "2026-12-05_23-47-02_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": null,
+   "runtime": "openxr"
   }
  },
  "version": 1
