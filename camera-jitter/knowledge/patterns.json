@@ -560,6 +560,32 @@
     "verdict": "JITTER"
    }
   },
+  "713b086c74": {
+   "causes": [
+    "the pose itself stepped (the runtime or the head input, not the game): in 53 of 53 jittery seconds the camera held about as often as the pose repeated",
+    "57% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06",
+   "games": {
+    "visceral-re8-vr": [
+     "2026-12-06_11-49-54_openxr"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-06",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 0.55,
+    "lag_share": 0.0,
+    "pictures_per_s": 60.0,
+    "place": "unknown",
+    "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 0.55,
+    "verdict": "JITTER"
+   }
+  },
   "71a4382280": {
    "causes": [
     "99% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
@@ -2511,6 +2537,16 @@
    "runtime": "openxr"
   },
   "2026-12-05_23-47-02_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-06_11-49-54_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": "713b086c74",
+   "runtime": "openxr"
+  },
+  "2026-12-06_12-08-50_openxr": {
    "game": "visceral-re8-vr",
    "pattern": null,
    "runtime": "openxr"
