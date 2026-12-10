@@ -1,0 +1,120 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 4579,
+ "seconds": 133.89,
+ "frames_per_s": 34.2,
+ "set_down_s": 57.2,
+ "hands": {
+  "L": {
+   "frames": 2084,
+   "usual_m": 0.1328,
+   "wander_p95_m": 0.0001,
+   "wander_max_m": 0.0016,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 2084,
+   "usual_m": 0.0935,
+   "wander_p95_m": 0.0001,
+   "wander_max_m": 0.0002,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 34.012,
+   "side": "L",
+   "who": "controller",
+   "m": 0.585
+  },
+  {
+   "t": 34.254,
+   "side": "R",
+   "who": "controller",
+   "m": 0.075
+  },
+  {
+   "t": 34.314,
+   "side": "R",
+   "who": "controller",
+   "m": 0.076
+  },
+  {
+   "t": 34.468,
+   "side": "R",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 34.498,
+   "side": "R",
+   "who": "controller",
+   "m": 0.073
+  },
+  {
+   "t": 34.743,
+   "side": "L",
+   "who": "controller",
+   "m": 0.081
+  },
+  {
+   "t": 37.357,
+   "side": "R",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 37.42,
+   "side": "L",
+   "who": "controller",
+   "m": 0.075
+  },
+  {
+   "t": 51.476,
+   "side": "R",
+   "who": "controller",
+   "m": 0.114
+  },
+  {
+   "t": 51.56,
+   "side": "R",
+   "who": "controller",
+   "m": 0.118
+  },
+  {
+   "t": 82.373,
+   "side": "R",
+   "who": "controller",
+   "m": 0.579
+  },
+  {
+   "t": 84.735,
+   "side": "R",
+   "who": "controller",
+   "m": 0.574
+  }
+ ],
+ "tracking": [
+  {
+   "t": 33.953,
+   "side": "L",
+   "s": 0.059,
+   "hands_m": 0.521,
+   "stacked": false
+  },
+  {
+   "t": 82.373,
+   "side": "R",
+   "s": 2.363,
+   "hands_m": 0.563,
+   "stacked": false
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "a controller jumped 12 times (tracking glitches); tracking lost 2 times. (57 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261211-004414.ghl"
+}
