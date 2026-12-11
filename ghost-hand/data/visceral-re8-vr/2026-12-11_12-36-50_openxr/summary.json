@@ -1,0 +1,75 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 113831,
+ "seconds": 1686.14,
+ "frames_per_s": 67.5,
+ "set_down_s": 1672.5,
+ "hands": {
+  "L": {
+   "frames": 868,
+   "usual_m": 0.0807,
+   "wander_p95_m": 0.0001,
+   "wander_max_m": 0.0001,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 868,
+   "usual_m": 0.0807,
+   "wander_p95_m": 0.0001,
+   "wander_max_m": 0.0001,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 240.836,
+   "side": "L",
+   "who": "controller",
+   "m": 0.06
+  },
+  {
+   "t": 240.836,
+   "side": "R",
+   "who": "controller",
+   "m": 0.06
+  },
+  {
+   "t": 988.317,
+   "side": "L",
+   "who": "controller",
+   "m": 0.061
+  },
+  {
+   "t": 1023.613,
+   "side": "L",
+   "who": "controller",
+   "m": 0.229
+  },
+  {
+   "t": 1023.613,
+   "side": "R",
+   "who": "controller",
+   "m": 0.114
+  },
+  {
+   "t": 1023.747,
+   "side": "L",
+   "who": "controller",
+   "m": 0.215
+  },
+  {
+   "t": 1023.747,
+   "side": "R",
+   "who": "controller",
+   "m": 0.153
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "a controller jumped 7 times (tracking glitches). (1672 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261211-120844.ghl"
+}
