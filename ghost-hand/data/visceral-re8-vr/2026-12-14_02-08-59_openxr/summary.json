@@ -1,0 +1,81 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 27378,
+ "seconds": 389.0,
+ "frames_per_s": 70.4,
+ "set_down_s": 384.3,
+ "hands": {
+  "L": {
+   "frames": 303,
+   "usual_m": 0.1551,
+   "wander_p95_m": 0.0745,
+   "wander_max_m": 0.5742,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 303,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.0001,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 97.646,
+   "side": "L",
+   "who": "controller",
+   "m": 0.136
+  },
+  {
+   "t": 97.646,
+   "side": "R",
+   "who": "controller",
+   "m": 0.136
+  },
+  {
+   "t": 126.977,
+   "side": "L",
+   "who": "controller",
+   "m": 0.635
+  },
+  {
+   "t": 126.977,
+   "side": "R",
+   "who": "controller",
+   "m": 0.318
+  },
+  {
+   "t": 127.093,
+   "side": "L",
+   "who": "controller",
+   "m": 0.136
+  },
+  {
+   "t": 127.093,
+   "side": "R",
+   "who": "controller",
+   "m": 0.136
+  },
+  {
+   "t": 245.854,
+   "side": "L",
+   "who": "controller",
+   "m": 0.132
+  },
+  {
+   "t": 245.854,
+   "side": "R",
+   "who": "controller",
+   "m": 0.136
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand wanders up to 7.4 cm from its usual place; a controller jumped 8 times (tracking glitches). (384 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261214-020230.ghl"
+}
