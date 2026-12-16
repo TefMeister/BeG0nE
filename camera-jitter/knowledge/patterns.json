@@ -1291,7 +1291,7 @@
    "causes": [
     "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
    ],
-   "count": 10,
+   "count": 11,
    "first_seen": "2026-11-26",
    "games": {
     "visceral-re8-vr": [
@@ -1304,11 +1304,12 @@
      "2026-11-29_01-41-41_openxr",
      "2026-11-29_23-31-00_openxr",
      "2026-12-02_23-52-11_openxr",
-     "2026-12-03_00-37-39_openxr"
+     "2026-12-03_00-37-39_openxr",
+     "2026-12-16_22-28-46_openxr"
     ]
    },
    "labels": {},
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-16",
    "values": {
     "camera_per_picture": 1.0,
     "held_share": 0.0,
@@ -3731,6 +3732,11 @@
   "2026-12-16_20-47-51_openxr": {
    "game": "visceral-re8-vr",
    "pattern": null,
+   "runtime": "openxr"
+  },
+  "2026-12-16_22-28-46_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": "bf52fd0b10",
    "runtime": "openxr"
   }
  },
