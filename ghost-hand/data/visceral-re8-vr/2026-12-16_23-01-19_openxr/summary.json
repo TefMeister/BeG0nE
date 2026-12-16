@@ -1,0 +1,30 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 12466,
+ "seconds": 172.78,
+ "frames_per_s": 72.1,
+ "set_down_s": 143.6,
+ "hands": {
+  "L": {
+   "frames": 1694,
+   "usual_m": 0.1028,
+   "wander_p95_m": 0.0218,
+   "wander_max_m": 0.023,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 1694,
+   "usual_m": 0.0744,
+   "wander_p95_m": 0.0097,
+   "wander_max_m": 0.0128
+  }
+ },
+ "jumps": [],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "The hands followed cleanly: no jumps, no lost tracking, no lag. (144 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261216-225826.ghl"
+}
