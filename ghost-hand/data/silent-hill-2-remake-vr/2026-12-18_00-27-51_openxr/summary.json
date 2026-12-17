@@ -1,0 +1,173 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 15128,
+ "seconds": 309.5,
+ "frames_per_s": 48.9,
+ "set_down_s": 219.2,
+ "hands": {},
+ "jumps": [
+  {
+   "t": 1.274,
+   "side": "L",
+   "who": "controller",
+   "m": 0.505
+  },
+  {
+   "t": 1.274,
+   "side": "R",
+   "who": "controller",
+   "m": 0.504
+  },
+  {
+   "t": 55.509,
+   "side": "R",
+   "who": "controller",
+   "m": 0.082
+  },
+  {
+   "t": 55.561,
+   "side": "R",
+   "who": "controller",
+   "m": 0.101
+  },
+  {
+   "t": 55.732,
+   "side": "R",
+   "who": "controller",
+   "m": 0.286
+  },
+  {
+   "t": 76.304,
+   "side": "R",
+   "who": "controller",
+   "m": 0.1
+  },
+  {
+   "t": 96.665,
+   "side": "L",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 98.166,
+   "side": "L",
+   "who": "controller",
+   "m": 0.213
+  },
+  {
+   "t": 100.862,
+   "side": "R",
+   "who": "controller",
+   "m": 0.618
+  },
+  {
+   "t": 149.105,
+   "side": "R",
+   "who": "controller",
+   "m": 0.618
+  },
+  {
+   "t": 154.94,
+   "side": "R",
+   "who": "controller",
+   "m": 0.618
+  },
+  {
+   "t": 156.778,
+   "side": "L",
+   "who": "controller",
+   "m": 0.082
+  },
+  {
+   "t": 157.192,
+   "side": "L",
+   "who": "controller",
+   "m": 0.09
+  },
+  {
+   "t": 157.279,
+   "side": "L",
+   "who": "controller",
+   "m": 0.077
+  },
+  {
+   "t": 157.298,
+   "side": "L",
+   "who": "controller",
+   "m": 0.082
+  },
+  {
+   "t": 170.605,
+   "side": "R",
+   "who": "controller",
+   "m": 0.618
+  },
+  {
+   "t": 267.048,
+   "side": "L",
+   "who": "controller",
+   "m": 0.717
+  },
+  {
+   "t": 279.859,
+   "side": "L",
+   "who": "controller",
+   "m": 0.708
+  },
+  {
+   "t": 279.859,
+   "side": "R",
+   "who": "controller",
+   "m": 0.619
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.001,
+   "side": "L",
+   "s": 1.273,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.001,
+   "side": "R",
+   "s": 1.273,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 100.862,
+   "side": "R",
+   "s": 48.243,
+   "hands_m": 0.223,
+   "stacked": true
+  },
+  {
+   "t": 154.94,
+   "side": "R",
+   "s": 15.665,
+   "hands_m": 0.187,
+   "stacked": true
+  },
+  {
+   "t": 267.048,
+   "side": "L",
+   "s": 12.812,
+   "hands_m": 0.619,
+   "stacked": false
+  },
+  {
+   "t": 279.859,
+   "side": "R",
+   "s": 0.0,
+   "hands_m": 0.708,
+   "stacked": false
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "a controller jumped 19 times (tracking glitches); tracking lost 6 times, 4 with the hands stacked (occlusion). (219 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261218-002242.ghl"
+}
