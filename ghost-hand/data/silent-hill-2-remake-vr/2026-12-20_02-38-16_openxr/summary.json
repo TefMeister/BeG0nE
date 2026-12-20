@@ -1,0 +1,43 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 14898,
+ "seconds": 181.22,
+ "frames_per_s": 82.2,
+ "set_down_s": 179.9,
+ "hands": {},
+ "jumps": [
+  {
+   "t": 83.312,
+   "side": "L",
+   "who": "controller",
+   "m": 1.47
+  },
+  {
+   "t": 83.312,
+   "side": "R",
+   "who": "controller",
+   "m": 1.47
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.0,
+   "side": "L",
+   "s": 83.312,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.0,
+   "side": "R",
+   "s": 83.312,
+   "hands_m": 0.0,
+   "stacked": true
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "a controller jumped 2 times (tracking glitches); tracking lost 2 times, 2 with the hands stacked (occlusion). (180 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261220-023515.ghl"
+}
