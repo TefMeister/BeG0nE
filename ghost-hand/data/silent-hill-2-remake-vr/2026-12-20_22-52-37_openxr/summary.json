@@ -1,0 +1,466 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 30080,
+ "seconds": 644.91,
+ "frames_per_s": 46.6,
+ "set_down_s": 469.0,
+ "hands": {
+  "L": {
+   "frames": 5337,
+   "usual_m": 0.1328,
+   "wander_p95_m": 1.5553,
+   "wander_max_m": 750.4318,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 5337,
+   "usual_m": 0.0935,
+   "wander_p95_m": 1.2991,
+   "wander_max_m": 750.1249,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 1.429,
+   "side": "L",
+   "who": "controller",
+   "m": 0.46
+  },
+  {
+   "t": 1.429,
+   "side": "R",
+   "who": "controller",
+   "m": 0.421
+  },
+  {
+   "t": 1.697,
+   "side": "L",
+   "who": "controller",
+   "m": 0.079
+  },
+  {
+   "t": 1.697,
+   "side": "R",
+   "who": "controller",
+   "m": 0.084
+  },
+  {
+   "t": 1.902,
+   "side": "R",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 68.228,
+   "side": "L",
+   "who": "game",
+   "m": 0.908
+  },
+  {
+   "t": 68.228,
+   "side": "R",
+   "who": "game",
+   "m": 1.062
+  },
+  {
+   "t": 68.798,
+   "side": "L",
+   "who": "game",
+   "m": 750.588
+  },
+  {
+   "t": 68.798,
+   "side": "R",
+   "who": "game",
+   "m": 750.16
+  },
+  {
+   "t": 68.814,
+   "side": "L",
+   "who": "game",
+   "m": 750.543
+  },
+  {
+   "t": 68.814,
+   "side": "R",
+   "who": "game",
+   "m": 750.16
+  },
+  {
+   "t": 71.687,
+   "side": "L",
+   "who": "game",
+   "m": 0.073
+  },
+  {
+   "t": 71.752,
+   "side": "L",
+   "who": "game",
+   "m": 8.574
+  },
+  {
+   "t": 71.752,
+   "side": "R",
+   "who": "game",
+   "m": 8.404
+  },
+  {
+   "t": 72.579,
+   "side": "L",
+   "who": "game",
+   "m": 8.604
+  },
+  {
+   "t": 72.579,
+   "side": "R",
+   "who": "game",
+   "m": 8.426
+  },
+  {
+   "t": 86.709,
+   "side": "L",
+   "who": "game",
+   "m": 10.001
+  },
+  {
+   "t": 86.709,
+   "side": "R",
+   "who": "game",
+   "m": 9.996
+  },
+  {
+   "t": 86.727,
+   "side": "L",
+   "who": "game",
+   "m": 12.121
+  },
+  {
+   "t": 86.727,
+   "side": "R",
+   "who": "game",
+   "m": 11.975
+  },
+  {
+   "t": 86.747,
+   "side": "L",
+   "who": "game",
+   "m": 1.056
+  },
+  {
+   "t": 86.747,
+   "side": "R",
+   "who": "game",
+   "m": 1.447
+  },
+  {
+   "t": 120.501,
+   "side": "R",
+   "who": "controller",
+   "m": 0.067
+  },
+  {
+   "t": 165.469,
+   "side": "L",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 165.469,
+   "side": "R",
+   "who": "controller",
+   "m": 0.067
+  },
+  {
+   "t": 187.462,
+   "side": "L",
+   "who": "game",
+   "m": 8.695
+  },
+  {
+   "t": 187.462,
+   "side": "R",
+   "who": "game",
+   "m": 8.931
+  },
+  {
+   "t": 188.269,
+   "side": "L",
+   "who": "game",
+   "m": 9.578
+  },
+  {
+   "t": 188.269,
+   "side": "R",
+   "who": "game",
+   "m": 10.094
+  },
+  {
+   "t": 189.827,
+   "side": "L",
+   "who": "game",
+   "m": 0.177
+  },
+  {
+   "t": 189.827,
+   "side": "R",
+   "who": "game",
+   "m": 0.159
+  },
+  {
+   "t": 199.261,
+   "side": "L",
+   "who": "game",
+   "m": 7.95
+  },
+  {
+   "t": 199.261,
+   "side": "R",
+   "who": "game",
+   "m": 8.305
+  },
+  {
+   "t": 199.5,
+   "side": "L",
+   "who": "game",
+   "m": 2.154
+  },
+  {
+   "t": 199.5,
+   "side": "R",
+   "who": "game",
+   "m": 1.948
+  },
+  {
+   "t": 199.526,
+   "side": "L",
+   "who": "game",
+   "m": 6.366
+  },
+  {
+   "t": 199.526,
+   "side": "R",
+   "who": "game",
+   "m": 6.609
+  },
+  {
+   "t": 199.547,
+   "side": "L",
+   "who": "game",
+   "m": 0.72
+  },
+  {
+   "t": 199.547,
+   "side": "R",
+   "who": "game",
+   "m": 0.502
+  },
+  {
+   "t": 369.98,
+   "side": "L",
+   "who": "controller",
+   "m": 0.074
+  },
+  {
+   "t": 370.605,
+   "side": "L",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 370.65,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 428.852,
+   "side": "L",
+   "who": "game",
+   "m": 1.563
+  },
+  {
+   "t": 428.852,
+   "side": "R",
+   "who": "game",
+   "m": 1.441
+  },
+  {
+   "t": 429.72,
+   "side": "R",
+   "who": "controller",
+   "m": 0.562
+  },
+  {
+   "t": 430.104,
+   "side": "R",
+   "who": "controller",
+   "m": 0.562
+  },
+  {
+   "t": 431.731,
+   "side": "L",
+   "who": "game",
+   "m": 0.861
+  },
+  {
+   "t": 431.731,
+   "side": "R",
+   "who": "game",
+   "m": 0.617
+  },
+  {
+   "t": 433.634,
+   "side": "L",
+   "who": "game",
+   "m": 0.741
+  },
+  {
+   "t": 433.634,
+   "side": "R",
+   "who": "game",
+   "m": 0.907
+  },
+  {
+   "t": 479.816,
+   "side": "R",
+   "who": "controller",
+   "m": 0.543
+  },
+  {
+   "t": 520.026,
+   "side": "R",
+   "who": "controller",
+   "m": 0.544
+  },
+  {
+   "t": 528.622,
+   "side": "R",
+   "who": "game",
+   "m": 0.11
+  },
+  {
+   "t": 533.818,
+   "side": "L",
+   "who": "game",
+   "m": 1.157
+  },
+  {
+   "t": 533.818,
+   "side": "R",
+   "who": "game",
+   "m": 1.125
+  },
+  {
+   "t": 534.271,
+   "side": "L",
+   "who": "game",
+   "m": 0.064
+  },
+  {
+   "t": 534.271,
+   "side": "R",
+   "who": "game",
+   "m": 0.064
+  },
+  {
+   "t": 534.289,
+   "side": "L",
+   "who": "game",
+   "m": 0.646
+  },
+  {
+   "t": 534.289,
+   "side": "R",
+   "who": "game",
+   "m": 0.706
+  },
+  {
+   "t": 560.748,
+   "side": "L",
+   "who": "controller",
+   "m": 0.075
+  },
+  {
+   "t": 560.918,
+   "side": "L",
+   "who": "controller",
+   "m": 0.093
+  },
+  {
+   "t": 579.56,
+   "side": "L",
+   "who": "controller",
+   "m": 0.663
+  },
+  {
+   "t": 581.619,
+   "side": "L",
+   "who": "controller",
+   "m": 0.663
+  },
+  {
+   "t": 588.697,
+   "side": "L",
+   "who": "controller",
+   "m": 0.663
+  },
+  {
+   "t": 606.109,
+   "side": "L",
+   "who": "controller",
+   "m": 0.664
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.0,
+   "side": "L",
+   "s": 1.429,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.0,
+   "side": "R",
+   "s": 1.429,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 429.72,
+   "side": "R",
+   "s": 0.384,
+   "hands_m": 0.628,
+   "stacked": false
+  },
+  {
+   "t": 479.816,
+   "side": "R",
+   "s": 40.211,
+   "hands_m": 0.608,
+   "stacked": false
+  },
+  {
+   "t": 579.56,
+   "side": "L",
+   "s": 2.059,
+   "hands_m": 0.71,
+   "stacked": false
+  },
+  {
+   "t": 588.697,
+   "side": "L",
+   "s": 17.412,
+   "hands_m": 0.708,
+   "stacked": false
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand wanders up to 155.5 cm from its usual place; the game's right hand wanders up to 129.9 cm from its usual place; the game's hand jumped 44 times while the controller was calm; a controller jumped 21 times (tracking glitches); tracking lost 6 times, 2 with the hands stacked (occlusion). (469 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261220-224152.ghl"
+}
