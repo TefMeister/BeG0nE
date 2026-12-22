@@ -1,0 +1,123 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 24548,
+ "seconds": 530.54,
+ "frames_per_s": 46.3,
+ "set_down_s": 512.7,
+ "hands": {
+  "L": {
+   "frames": 780,
+   "usual_m": 0.0807,
+   "wander_p95_m": 0.0481,
+   "wander_max_m": 0.1818,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 780,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0001,
+   "wander_max_m": 0.0001,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 163.059,
+   "side": "L",
+   "who": "controller",
+   "m": 0.299
+  },
+  {
+   "t": 163.059,
+   "side": "R",
+   "who": "controller",
+   "m": 0.299
+  },
+  {
+   "t": 164.33,
+   "side": "L",
+   "who": "controller",
+   "m": 0.488
+  },
+  {
+   "t": 164.33,
+   "side": "R",
+   "who": "controller",
+   "m": 0.248
+  },
+  {
+   "t": 169.459,
+   "side": "L",
+   "who": "controller",
+   "m": 0.487
+  },
+  {
+   "t": 169.459,
+   "side": "R",
+   "who": "controller",
+   "m": 0.25
+  },
+  {
+   "t": 169.65,
+   "side": "L",
+   "who": "controller",
+   "m": 0.665
+  },
+  {
+   "t": 169.65,
+   "side": "R",
+   "who": "controller",
+   "m": 0.148
+  },
+  {
+   "t": 169.672,
+   "side": "L",
+   "who": "game",
+   "m": 0.083
+  },
+  {
+   "t": 244.255,
+   "side": "L",
+   "who": "controller",
+   "m": 0.654
+  },
+  {
+   "t": 244.255,
+   "side": "R",
+   "who": "controller",
+   "m": 0.15
+  },
+  {
+   "t": 259.15,
+   "side": "L",
+   "who": "controller",
+   "m": 0.687
+  },
+  {
+   "t": 259.363,
+   "side": "L",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 529.932,
+   "side": "L",
+   "who": "controller",
+   "m": 0.449
+  },
+  {
+   "t": 529.932,
+   "side": "R",
+   "who": "controller",
+   "m": 0.177
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand wanders up to 4.8 cm from its usual place; the game's hand jumped 1 times while the controller was calm; a controller jumped 14 times (tracking glitches). (513 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261222-190019.ghl"
+}
