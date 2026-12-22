@@ -1,0 +1,115 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 42655,
+ "seconds": 700.1,
+ "frames_per_s": 60.9,
+ "set_down_s": 608.5,
+ "hands": {
+  "L": {
+   "frames": 5066,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0484,
+   "wander_max_m": 0.0755,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 5066,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.003
+  }
+ },
+ "jumps": [
+  {
+   "t": 101.303,
+   "side": "L",
+   "who": "controller",
+   "m": 0.687
+  },
+  {
+   "t": 195.161,
+   "side": "L",
+   "who": "controller",
+   "m": 1.026
+  },
+  {
+   "t": 206.391,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 272.287,
+   "side": "L",
+   "who": "controller",
+   "m": 0.838
+  },
+  {
+   "t": 283.492,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 351.544,
+   "side": "L",
+   "who": "controller",
+   "m": 0.838
+  },
+  {
+   "t": 362.765,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 494.229,
+   "side": "L",
+   "who": "controller",
+   "m": 0.838
+  },
+  {
+   "t": 506.066,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 526.473,
+   "side": "L",
+   "who": "game",
+   "m": 0.062
+  },
+  {
+   "t": 543.614,
+   "side": "L",
+   "who": "controller",
+   "m": 0.827
+  },
+  {
+   "t": 555.47,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 593.157,
+   "side": "L",
+   "who": "controller",
+   "m": 0.9
+  },
+  {
+   "t": 604.988,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand wanders up to 4.8 cm from its usual place; the game's hand jumped 1 times while the controller was calm; a controller jumped 13 times (tracking glitches). (608 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261222-130317.ghl"
+}
