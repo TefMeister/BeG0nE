@@ -1,0 +1,135 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 20917,
+ "seconds": 320.24,
+ "frames_per_s": 65.3,
+ "set_down_s": 285.7,
+ "hands": {
+  "L": {
+   "frames": 2062,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.0001,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 2062,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.0001,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 98.936,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 116.336,
+   "side": "L",
+   "who": "controller",
+   "m": 0.698
+  },
+  {
+   "t": 116.336,
+   "side": "R",
+   "who": "controller",
+   "m": 0.446
+  },
+  {
+   "t": 156.827,
+   "side": "L",
+   "who": "controller",
+   "m": 0.796
+  },
+  {
+   "t": 156.827,
+   "side": "R",
+   "who": "controller",
+   "m": 0.446
+  },
+  {
+   "t": 168.652,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 182.73,
+   "side": "L",
+   "who": "controller",
+   "m": 0.744
+  },
+  {
+   "t": 188.555,
+   "side": "L",
+   "who": "controller",
+   "m": 0.811
+  },
+  {
+   "t": 188.555,
+   "side": "R",
+   "who": "controller",
+   "m": 0.472
+  },
+  {
+   "t": 190.834,
+   "side": "L",
+   "who": "controller",
+   "m": 0.811
+  },
+  {
+   "t": 190.834,
+   "side": "R",
+   "who": "controller",
+   "m": 0.473
+  },
+  {
+   "t": 223.858,
+   "side": "R",
+   "who": "controller",
+   "m": 0.433
+  },
+  {
+   "t": 235.726,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 249.805,
+   "side": "L",
+   "who": "controller",
+   "m": 0.753
+  },
+  {
+   "t": 255.678,
+   "side": "R",
+   "who": "controller",
+   "m": 0.43
+  },
+  {
+   "t": 257.212,
+   "side": "L",
+   "who": "controller",
+   "m": 0.811
+  },
+  {
+   "t": 257.212,
+   "side": "R",
+   "who": "controller",
+   "m": 0.446
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "a controller jumped 17 times (tracking glitches). (286 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261222-131551.ghl"
+}
