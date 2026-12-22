@@ -1,0 +1,8 @@
+# silent-hill-2-remake-vr (openxr) - Ghost Hand
+
+Log `silent-hill-2-remake-vr_20261222-063658.ghl`, checked 2026-12-22 06:49. `[measured]`: one VR session.
+
+The hands followed cleanly: no jumps, no lost tracking, no lag. (712 s with the controllers set down or asleep left out.)
+
+- quality: **good**
+- 712.53 s, 69.7 frames a second
