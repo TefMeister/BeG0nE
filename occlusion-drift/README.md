@@ -31,7 +31,7 @@ the scope or the sights.**
 
 | Game | Needs | Status |
 | --- | --- | --- |
-| [Resident Evil Village](games/re-village/) | REFramework (its built-in VR mode) | In testing |
+| [Resident Evil Village](games/re-village/) | REFramework (its built-in VR mode) | Shipped inside the [RE Village VR scope](https://github.com/TefMeister/re-village-scope-vr/releases/latest) since its v1.1.1; no separate download |
 
 ## For modders, human or AI
 
