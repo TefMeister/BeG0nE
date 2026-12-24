@@ -1,6 +1,6 @@
 # What the numbers say about jittery and smooth VR cameras
 
-Rebuilt 2026-12-23 13:26 from 498 sessions boiled down to 75 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
+Rebuilt 2026-12-24 17:37 from 499 sessions boiled down to 75 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
 
 ## Across every game, headset simulator
 
@@ -82,7 +82,7 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 ## Every pattern
 
-| id | label | where | seen | games | camera writes per picture | pose reads per picture | pictures that went out with an unchanged camera | pose reads identical to the one before | pictures whose camera matches the pose before last | age of the pose when the camera was written (ms) | pictures a second | checker said |
+| id | label | where | seen | games | camera writes per picture | pose reads per picture | pictures that went out with an unchanged camera | pose reads identical to the one before | pictures whose camera was written from the pose before the newest one | age of the pose when the camera was written (ms) | pictures a second | checker said |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `bf52fd0b10` | unlabelled | VR, headset or simulator not recorded | 13 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 70 | JITTER |
 | `96a5808884` | unlabelled | VR, headset or simulator not recorded | 10 | visceral-re8-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 70 | JITTER |
