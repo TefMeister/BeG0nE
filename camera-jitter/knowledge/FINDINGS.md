@@ -1,10 +1,10 @@
 # What the numbers say about jittery and smooth VR cameras
 
-Rebuilt 2026-12-24 21:07 from 520 sessions boiled down to 75 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
+Rebuilt 2026-12-24 21:19 from 521 sessions boiled down to 76 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
 
 ## Across every game, headset simulator
 
-11 patterns: 11 jittery, 0 smooth, 0 contradictory, 11 unlabelled.
+12 patterns: 12 jittery, 0 smooth, 0 contradictory, 12 unlabelled.
 
 Nothing to compare yet: it needs at least one labelled jittery and one labelled smooth pattern.
 
@@ -16,7 +16,7 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 
 ## the-darkness-vr, headset simulator
 
-6 patterns: 6 jittery, 0 smooth, 0 contradictory, 6 unlabelled.
+7 patterns: 7 jittery, 0 smooth, 0 contradictory, 7 unlabelled.
 
 Nothing to compare yet: it needs at least one labelled jittery and one labelled smooth pattern.
 
@@ -134,6 +134,7 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 | `8ebb906ef1` | unlabelled | VR, headset or simulator not recorded | 1 | psychonauts-vr | 1 | 1 | 1 | 1 | 0.5 | 8 | 60 | JITTER |
 | `90897fb697` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 65 | JITTER |
 | `9b651f93fc` | unlabelled | VR, headset or simulator not recorded | 1 | alice-madness-returns-vr | 0.25 | 1 | 1 | 1 | 0 | 10 | 60 | JITTER |
+| `aed938105b` | unlabelled | headset simulator | 1 | the-darkness-vr | 1 | 1 | 0.8 | 0.8 | 0 | 0 | 55 | JITTER |
 | `b0523ef79f` | unlabelled | real headset | 1 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 65 | JITTER |
 | `b0e3cb5b83` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 0.6 | 0.75 | 0.1 | 0 | 75 | JITTER |
 | `b1ccdd93ca` | unlabelled | VR, headset or simulator not recorded | 1 | visceral-re8-vr | 1 | 1 | 0.65 | 0.65 | 0.2 | 0 | 70 | JITTER |
