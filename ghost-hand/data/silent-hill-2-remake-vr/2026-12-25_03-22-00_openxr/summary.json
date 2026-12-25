@@ -1,0 +1,123 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 81893,
+ "seconds": 1354.45,
+ "frames_per_s": 60.5,
+ "set_down_s": 1271.8,
+ "hands": {
+  "L": {
+   "frames": 4657,
+   "usual_m": 0.1328,
+   "wander_p95_m": 0.0579,
+   "wander_max_m": 0.1097,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 4657,
+   "usual_m": 0.0936,
+   "wander_p95_m": 0.0129,
+   "wander_max_m": 0.0355,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 291.267,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 293.843,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 374.975,
+   "side": "L",
+   "who": "controller",
+   "m": 0.23
+  },
+  {
+   "t": 425.467,
+   "side": "L",
+   "who": "controller",
+   "m": 0.231
+  },
+  {
+   "t": 438.918,
+   "side": "L",
+   "who": "controller",
+   "m": 0.231
+  },
+  {
+   "t": 473.14,
+   "side": "L",
+   "who": "controller",
+   "m": 0.227
+  },
+  {
+   "t": 486.779,
+   "side": "L",
+   "who": "controller",
+   "m": 0.234
+  },
+  {
+   "t": 500.179,
+   "side": "L",
+   "who": "controller",
+   "m": 0.23
+  },
+  {
+   "t": 513.651,
+   "side": "L",
+   "who": "controller",
+   "m": 0.232
+  },
+  {
+   "t": 572.979,
+   "side": "L",
+   "who": "controller",
+   "m": 0.231
+  },
+  {
+   "t": 580.506,
+   "side": "L",
+   "who": "controller",
+   "m": 0.228
+  },
+  {
+   "t": 580.506,
+   "side": "R",
+   "who": "controller",
+   "m": 0.34
+  },
+  {
+   "t": 627.402,
+   "side": "L",
+   "who": "controller",
+   "m": 0.231
+  },
+  {
+   "t": 632.01,
+   "side": "L",
+   "who": "controller",
+   "m": 0.06
+  },
+  {
+   "t": 1319.233,
+   "side": "L",
+   "who": "controller",
+   "m": 0.227
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand wanders up to 5.8 cm from its usual place; the game's hand jumped 2 times while the controller was calm; a controller jumped 13 times (tracking glitches). (1272 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261225-025926.ghl"
+}
