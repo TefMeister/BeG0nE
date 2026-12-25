@@ -1,0 +1,32 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 12195,
+ "seconds": 214.13,
+ "frames_per_s": 57.0,
+ "set_down_s": 202.7,
+ "hands": {
+  "L": {
+   "frames": 680,
+   "usual_m": 0.1328,
+   "wander_p95_m": 0.0001,
+   "wander_max_m": 0.0002,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 680,
+   "usual_m": 0.0935,
+   "wander_p95_m": 0.011,
+   "wander_max_m": 0.0135,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "The hands followed cleanly: no jumps, no lost tracking, no lag. (203 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261225-024015.ghl"
+}
