@@ -1,0 +1,120 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 31456,
+ "seconds": 466.12,
+ "frames_per_s": 67.5,
+ "set_down_s": 435.4,
+ "hands": {
+  "L": {
+   "frames": 1843,
+   "usual_m": 0.1328,
+   "wander_p95_m": 0.0001,
+   "wander_max_m": 0.0002,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 1843,
+   "usual_m": 0.0936,
+   "wander_p95_m": 0.0105,
+   "wander_max_m": 0.2111,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 86.368,
+   "side": "L",
+   "who": "controller",
+   "m": 1.242
+  },
+  {
+   "t": 86.368,
+   "side": "R",
+   "who": "controller",
+   "m": 1.324
+  },
+  {
+   "t": 103.761,
+   "side": "R",
+   "who": "controller",
+   "m": 0.309
+  },
+  {
+   "t": 139.598,
+   "side": "L",
+   "who": "controller",
+   "m": 0.208
+  },
+  {
+   "t": 139.598,
+   "side": "R",
+   "who": "controller",
+   "m": 0.122
+  },
+  {
+   "t": 157.542,
+   "side": "R",
+   "who": "controller",
+   "m": 0.119
+  },
+  {
+   "t": 193.716,
+   "side": "R",
+   "who": "controller",
+   "m": 0.508
+  },
+  {
+   "t": 281.353,
+   "side": "R",
+   "who": "controller",
+   "m": 0.5
+  },
+  {
+   "t": 309.554,
+   "side": "R",
+   "who": "controller",
+   "m": 0.517
+  },
+  {
+   "t": 388.542,
+   "side": "R",
+   "who": "controller",
+   "m": 0.504
+  },
+  {
+   "t": 397.023,
+   "side": "R",
+   "who": "controller",
+   "m": 0.32
+  },
+  {
+   "t": 397.038,
+   "side": "R",
+   "who": "game",
+   "m": 0.072
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.0,
+   "side": "L",
+   "s": 86.368,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.0,
+   "side": "R",
+   "s": 86.368,
+   "hands_m": 0.0,
+   "stacked": true
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's hand jumped 1 times while the controller was calm; a controller jumped 11 times (tracking glitches); tracking lost 2 times, 2 with the hands stacked (occlusion). (435 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261225-043652.ghl"
+}
