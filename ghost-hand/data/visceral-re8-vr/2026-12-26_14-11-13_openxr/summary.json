@@ -1,0 +1,237 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 51615,
+ "seconds": 918.47,
+ "frames_per_s": 56.2,
+ "set_down_s": 590.5,
+ "hands": {
+  "L": {
+   "frames": 17911,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0485,
+   "wander_max_m": 0.1447,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 17911,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.031,
+   "wander_max_m": 0.0879,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 115.391,
+   "side": "L",
+   "who": "controller",
+   "m": 0.704
+  },
+  {
+   "t": 139.496,
+   "side": "L",
+   "who": "controller",
+   "m": 0.707
+  },
+  {
+   "t": 155.828,
+   "side": "L",
+   "who": "controller",
+   "m": 0.687
+  },
+  {
+   "t": 188.761,
+   "side": "L",
+   "who": "controller",
+   "m": 1.028
+  },
+  {
+   "t": 244.436,
+   "side": "L",
+   "who": "controller",
+   "m": 1.03
+  },
+  {
+   "t": 262.664,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 280.526,
+   "side": "L",
+   "who": "game",
+   "m": 0.063
+  },
+  {
+   "t": 280.547,
+   "side": "L",
+   "who": "game",
+   "m": 0.075
+  },
+  {
+   "t": 285.007,
+   "side": "L",
+   "who": "game",
+   "m": 0.07
+  },
+  {
+   "t": 301.778,
+   "side": "L",
+   "who": "game",
+   "m": 0.162
+  },
+  {
+   "t": 317.355,
+   "side": "L",
+   "who": "controller",
+   "m": 0.867
+  },
+  {
+   "t": 362.072,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 401.547,
+   "side": "L",
+   "who": "controller",
+   "m": 0.881
+  },
+  {
+   "t": 421.229,
+   "side": "L",
+   "who": "controller",
+   "m": 0.689
+  },
+  {
+   "t": 448.58,
+   "side": "L",
+   "who": "controller",
+   "m": 1.025
+  },
+  {
+   "t": 454.558,
+   "side": "L",
+   "who": "controller",
+   "m": 0.703
+  },
+  {
+   "t": 468.427,
+   "side": "R",
+   "who": "game",
+   "m": 0.154
+  },
+  {
+   "t": 536.748,
+   "side": "L",
+   "who": "controller",
+   "m": 0.972
+  },
+  {
+   "t": 536.748,
+   "side": "R",
+   "who": "game",
+   "m": 0.178
+  },
+  {
+   "t": 548.25,
+   "side": "L",
+   "who": "controller",
+   "m": 0.691
+  },
+  {
+   "t": 587.409,
+   "side": "L",
+   "who": "game",
+   "m": 0.171
+  },
+  {
+   "t": 604.942,
+   "side": "L",
+   "who": "controller",
+   "m": 0.873
+  },
+  {
+   "t": 610.938,
+   "side": "L",
+   "who": "controller",
+   "m": 0.704
+  },
+  {
+   "t": 622.243,
+   "side": "L",
+   "who": "game",
+   "m": 0.067
+  },
+  {
+   "t": 625.514,
+   "side": "L",
+   "who": "game",
+   "m": 0.211
+  },
+  {
+   "t": 627.187,
+   "side": "L",
+   "who": "game",
+   "m": 0.128
+  },
+  {
+   "t": 646.882,
+   "side": "L",
+   "who": "controller",
+   "m": 0.778
+  },
+  {
+   "t": 718.088,
+   "side": "L",
+   "who": "controller",
+   "m": 0.704
+  },
+  {
+   "t": 735.96,
+   "side": "L",
+   "who": "controller",
+   "m": 0.791
+  },
+  {
+   "t": 778.041,
+   "side": "L",
+   "who": "controller",
+   "m": 0.703
+  },
+  {
+   "t": 804.49,
+   "side": "L",
+   "who": "game",
+   "m": 0.265
+  },
+  {
+   "t": 805.469,
+   "side": "L",
+   "who": "game",
+   "m": 0.207
+  },
+  {
+   "t": 828.999,
+   "side": "L",
+   "who": "controller",
+   "m": 0.705
+  },
+  {
+   "t": 850.097,
+   "side": "L",
+   "who": "controller",
+   "m": 0.952
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand wanders up to 4.9 cm from its usual place; the game's right hand wanders up to 3.1 cm from its usual place; the game's hand jumped 12 times while the controller was calm; a controller jumped 22 times (tracking glitches). (590 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261226-135554.ghl"
+}
