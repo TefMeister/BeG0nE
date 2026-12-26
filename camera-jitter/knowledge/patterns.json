@@ -562,6 +562,32 @@
     "verdict": "JITTER"
    }
   },
+  "473fdc76de": {
+   "causes": [
+    "the pose itself stepped (the runtime or the head input, not the game): in 30 of 31 jittery seconds the camera held about as often as the pose repeated",
+    "21% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-26",
+   "games": {
+    "the-darkness-vr": [
+     "2026-12-26_16-52-14_openxr-headset"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-26",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 0.1,
+    "lag_share": 0.3,
+    "pictures_per_s": 50.0,
+    "place": "headset",
+    "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 0.1,
+    "verdict": "JITTER"
+   }
+  },
   "4f5cab0f86": {
    "causes": [
     "80% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
@@ -4879,6 +4905,11 @@
    "game": "the-darkness-vr",
    "pattern": null,
    "runtime": "openxr-sim"
+  },
+  "2026-12-26_16-52-14_openxr-headset": {
+   "game": "the-darkness-vr",
+   "pattern": "473fdc76de",
+   "runtime": "openxr-headset"
   }
  },
  "version": 1
