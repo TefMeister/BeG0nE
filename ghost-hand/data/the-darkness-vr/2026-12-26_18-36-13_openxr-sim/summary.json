@@ -1,0 +1,633 @@
+{
+ "game": "the-darkness-vr",
+ "runtime": "openxr-sim",
+ "frames": 3641,
+ "seconds": 64.68,
+ "frames_per_s": 56.3,
+ "set_down_s": 44.6,
+ "hands": {
+  "L": {
+   "frames": 715,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 10.1205,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 715,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 11.5679,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 0.154,
+   "side": "L",
+   "who": "game",
+   "m": 3.334
+  },
+  {
+   "t": 0.154,
+   "side": "R",
+   "who": "game",
+   "m": 3.81
+  },
+  {
+   "t": 6.519,
+   "side": "L",
+   "who": "controller",
+   "m": 1.248
+  },
+  {
+   "t": 6.519,
+   "side": "R",
+   "who": "controller",
+   "m": 1.248
+  },
+  {
+   "t": 38.889,
+   "side": "L",
+   "who": "controller",
+   "m": 186.067
+  },
+  {
+   "t": 38.889,
+   "side": "R",
+   "who": "controller",
+   "m": 183.643
+  },
+  {
+   "t": 47.026,
+   "side": "L",
+   "who": "controller",
+   "m": 0.319
+  },
+  {
+   "t": 47.026,
+   "side": "R",
+   "who": "controller",
+   "m": 0.325
+  },
+  {
+   "t": 47.043,
+   "side": "L",
+   "who": "controller",
+   "m": 0.252
+  },
+  {
+   "t": 47.043,
+   "side": "R",
+   "who": "controller",
+   "m": 0.254
+  },
+  {
+   "t": 47.061,
+   "side": "L",
+   "who": "controller",
+   "m": 0.315
+  },
+  {
+   "t": 47.061,
+   "side": "R",
+   "who": "controller",
+   "m": 0.316
+  },
+  {
+   "t": 47.078,
+   "side": "L",
+   "who": "controller",
+   "m": 0.277
+  },
+  {
+   "t": 47.078,
+   "side": "R",
+   "who": "controller",
+   "m": 0.281
+  },
+  {
+   "t": 47.094,
+   "side": "L",
+   "who": "controller",
+   "m": 0.607
+  },
+  {
+   "t": 47.094,
+   "side": "R",
+   "who": "controller",
+   "m": 0.628
+  },
+  {
+   "t": 47.115,
+   "side": "L",
+   "who": "controller",
+   "m": 0.346
+  },
+  {
+   "t": 47.115,
+   "side": "R",
+   "who": "controller",
+   "m": 0.346
+  },
+  {
+   "t": 47.187,
+   "side": "L",
+   "who": "controller",
+   "m": 0.496
+  },
+  {
+   "t": 47.187,
+   "side": "R",
+   "who": "controller",
+   "m": 0.501
+  },
+  {
+   "t": 47.203,
+   "side": "L",
+   "who": "controller",
+   "m": 0.87
+  },
+  {
+   "t": 47.203,
+   "side": "R",
+   "who": "controller",
+   "m": 0.883
+  },
+  {
+   "t": 47.217,
+   "side": "L",
+   "who": "controller",
+   "m": 0.83
+  },
+  {
+   "t": 47.217,
+   "side": "R",
+   "who": "controller",
+   "m": 0.85
+  },
+  {
+   "t": 47.233,
+   "side": "L",
+   "who": "controller",
+   "m": 0.375
+  },
+  {
+   "t": 47.233,
+   "side": "R",
+   "who": "controller",
+   "m": 0.375
+  },
+  {
+   "t": 47.251,
+   "side": "L",
+   "who": "controller",
+   "m": 0.341
+  },
+  {
+   "t": 47.251,
+   "side": "R",
+   "who": "controller",
+   "m": 0.341
+  },
+  {
+   "t": 47.265,
+   "side": "L",
+   "who": "controller",
+   "m": 0.638
+  },
+  {
+   "t": 47.265,
+   "side": "R",
+   "who": "controller",
+   "m": 0.647
+  },
+  {
+   "t": 47.35,
+   "side": "L",
+   "who": "controller",
+   "m": 0.177
+  },
+  {
+   "t": 47.35,
+   "side": "R",
+   "who": "controller",
+   "m": 0.18
+  },
+  {
+   "t": 47.366,
+   "side": "L",
+   "who": "controller",
+   "m": 0.136
+  },
+  {
+   "t": 47.366,
+   "side": "R",
+   "who": "controller",
+   "m": 0.141
+  },
+  {
+   "t": 47.38,
+   "side": "L",
+   "who": "controller",
+   "m": 0.521
+  },
+  {
+   "t": 47.38,
+   "side": "R",
+   "who": "controller",
+   "m": 0.531
+  },
+  {
+   "t": 47.398,
+   "side": "L",
+   "who": "controller",
+   "m": 0.879
+  },
+  {
+   "t": 47.398,
+   "side": "R",
+   "who": "controller",
+   "m": 0.891
+  },
+  {
+   "t": 47.412,
+   "side": "L",
+   "who": "controller",
+   "m": 0.46
+  },
+  {
+   "t": 47.412,
+   "side": "R",
+   "who": "controller",
+   "m": 0.46
+  },
+  {
+   "t": 47.569,
+   "side": "L",
+   "who": "controller",
+   "m": 0.576
+  },
+  {
+   "t": 47.569,
+   "side": "R",
+   "who": "controller",
+   "m": 0.583
+  },
+  {
+   "t": 47.586,
+   "side": "L",
+   "who": "controller",
+   "m": 0.193
+  },
+  {
+   "t": 47.586,
+   "side": "R",
+   "who": "controller",
+   "m": 0.198
+  },
+  {
+   "t": 47.603,
+   "side": "L",
+   "who": "controller",
+   "m": 0.204
+  },
+  {
+   "t": 47.603,
+   "side": "R",
+   "who": "controller",
+   "m": 0.209
+  },
+  {
+   "t": 47.616,
+   "side": "L",
+   "who": "controller",
+   "m": 0.141
+  },
+  {
+   "t": 47.616,
+   "side": "R",
+   "who": "controller",
+   "m": 0.142
+  },
+  {
+   "t": 47.634,
+   "side": "L",
+   "who": "controller",
+   "m": 0.169
+  },
+  {
+   "t": 47.634,
+   "side": "R",
+   "who": "controller",
+   "m": 0.171
+  },
+  {
+   "t": 47.66,
+   "side": "L",
+   "who": "controller",
+   "m": 0.137
+  },
+  {
+   "t": 47.66,
+   "side": "R",
+   "who": "controller",
+   "m": 0.137
+  },
+  {
+   "t": 47.722,
+   "side": "L",
+   "who": "controller",
+   "m": 0.272
+  },
+  {
+   "t": 47.722,
+   "side": "R",
+   "who": "controller",
+   "m": 0.272
+  },
+  {
+   "t": 47.736,
+   "side": "L",
+   "who": "controller",
+   "m": 0.1
+  },
+  {
+   "t": 47.736,
+   "side": "R",
+   "who": "controller",
+   "m": 0.1
+  },
+  {
+   "t": 47.784,
+   "side": "L",
+   "who": "controller",
+   "m": 0.135
+  },
+  {
+   "t": 47.784,
+   "side": "R",
+   "who": "controller",
+   "m": 0.136
+  },
+  {
+   "t": 47.799,
+   "side": "L",
+   "who": "controller",
+   "m": 0.099
+  },
+  {
+   "t": 47.799,
+   "side": "R",
+   "who": "controller",
+   "m": 0.102
+  },
+  {
+   "t": 47.883,
+   "side": "L",
+   "who": "controller",
+   "m": 0.12
+  },
+  {
+   "t": 47.883,
+   "side": "R",
+   "who": "controller",
+   "m": 0.121
+  },
+  {
+   "t": 47.92,
+   "side": "L",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 47.92,
+   "side": "R",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 47.932,
+   "side": "L",
+   "who": "controller",
+   "m": 0.081
+  },
+  {
+   "t": 47.932,
+   "side": "R",
+   "who": "controller",
+   "m": 0.081
+  },
+  {
+   "t": 50.594,
+   "side": "L",
+   "who": "controller",
+   "m": 0.191
+  },
+  {
+   "t": 50.594,
+   "side": "R",
+   "who": "controller",
+   "m": 0.19
+  },
+  {
+   "t": 50.61,
+   "side": "L",
+   "who": "controller",
+   "m": 0.601
+  },
+  {
+   "t": 50.61,
+   "side": "R",
+   "who": "controller",
+   "m": 0.612
+  },
+  {
+   "t": 50.745,
+   "side": "L",
+   "who": "controller",
+   "m": 0.816
+  },
+  {
+   "t": 50.745,
+   "side": "R",
+   "who": "controller",
+   "m": 0.82
+  },
+  {
+   "t": 50.859,
+   "side": "L",
+   "who": "controller",
+   "m": 1.35
+  },
+  {
+   "t": 50.859,
+   "side": "R",
+   "who": "controller",
+   "m": 1.358
+  },
+  {
+   "t": 50.879,
+   "side": "L",
+   "who": "controller",
+   "m": 0.477
+  },
+  {
+   "t": 50.879,
+   "side": "R",
+   "who": "controller",
+   "m": 0.479
+  },
+  {
+   "t": 50.897,
+   "side": "L",
+   "who": "controller",
+   "m": 1.429
+  },
+  {
+   "t": 50.897,
+   "side": "R",
+   "who": "controller",
+   "m": 1.435
+  },
+  {
+   "t": 50.916,
+   "side": "L",
+   "who": "controller",
+   "m": 0.925
+  },
+  {
+   "t": 50.916,
+   "side": "R",
+   "who": "controller",
+   "m": 0.921
+  },
+  {
+   "t": 50.935,
+   "side": "L",
+   "who": "controller",
+   "m": 0.608
+  },
+  {
+   "t": 50.935,
+   "side": "R",
+   "who": "controller",
+   "m": 0.612
+  },
+  {
+   "t": 50.952,
+   "side": "L",
+   "who": "controller",
+   "m": 0.701
+  },
+  {
+   "t": 50.952,
+   "side": "R",
+   "who": "controller",
+   "m": 0.7
+  },
+  {
+   "t": 50.968,
+   "side": "L",
+   "who": "controller",
+   "m": 1.231
+  },
+  {
+   "t": 50.968,
+   "side": "R",
+   "who": "controller",
+   "m": 1.278
+  },
+  {
+   "t": 51.039,
+   "side": "L",
+   "who": "controller",
+   "m": 0.501
+  },
+  {
+   "t": 51.039,
+   "side": "R",
+   "who": "controller",
+   "m": 0.497
+  },
+  {
+   "t": 51.051,
+   "side": "L",
+   "who": "controller",
+   "m": 0.593
+  },
+  {
+   "t": 51.051,
+   "side": "R",
+   "who": "controller",
+   "m": 0.595
+  },
+  {
+   "t": 51.071,
+   "side": "L",
+   "who": "controller",
+   "m": 0.312
+  },
+  {
+   "t": 51.071,
+   "side": "R",
+   "who": "controller",
+   "m": 0.313
+  },
+  {
+   "t": 51.089,
+   "side": "L",
+   "who": "controller",
+   "m": 0.988
+  },
+  {
+   "t": 51.089,
+   "side": "R",
+   "who": "controller",
+   "m": 0.996
+  },
+  {
+   "t": 51.106,
+   "side": "L",
+   "who": "controller",
+   "m": 1.089
+  },
+  {
+   "t": 51.106,
+   "side": "R",
+   "who": "controller",
+   "m": 1.09
+  },
+  {
+   "t": 51.332,
+   "side": "L",
+   "who": "controller",
+   "m": 0.222
+  },
+  {
+   "t": 51.332,
+   "side": "R",
+   "who": "controller",
+   "m": 0.221
+  },
+  {
+   "t": 51.629,
+   "side": "L",
+   "who": "controller",
+   "m": 0.072
+  },
+  {
+   "t": 51.629,
+   "side": "R",
+   "who": "controller",
+   "m": 0.072
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's hand jumped 2 times while the controller was calm; a controller jumped 98 times (tracking glitches). (45 s with the controllers set down or asleep left out.)",
+ "file": "the-darkness-vr_20261226-183509.ghl"
+}
