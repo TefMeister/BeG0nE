@@ -1550,7 +1550,7 @@
    "causes": [
     "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
    ],
-   "count": 13,
+   "count": 14,
    "first_seen": "2026-11-26",
    "games": {
     "visceral-re8-vr": [
@@ -1566,11 +1566,12 @@
      "2026-12-03_00-37-39_openxr",
      "2026-12-16_22-28-46_openxr",
      "2026-12-16_22-51-34_openxr",
-     "2026-12-20_00-53-22_openxr"
+     "2026-12-20_00-53-22_openxr",
+     "2026-12-27_23-38-06_openxr"
     ]
    },
    "labels": {},
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-27",
    "values": {
     "camera_per_picture": 1.0,
     "held_share": 0.0,
@@ -5091,6 +5092,11 @@
    "game": "the-darkness-vr",
    "pattern": "1b8757d98b",
    "runtime": "openxr-headset"
+  },
+  "2026-12-27_23-38-06_openxr": {
+   "game": "visceral-re8-vr",
+   "pattern": "bf52fd0b10",
+   "runtime": "openxr"
   }
  },
  "version": 1
