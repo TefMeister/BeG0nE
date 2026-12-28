@@ -1,0 +1,56 @@
+{
+ "game": "the-darkness-vr",
+ "runtime": "openxr-sim",
+ "frames": 2284,
+ "seconds": 77.42,
+ "frames_per_s": 29.5,
+ "hands": {
+  "L": {
+   "frames": 2116,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 18.7425,
+   "lag_frames": 2,
+   "lag_ms": 67.8
+  },
+  "R": {
+   "frames": 2116,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 21.4252,
+   "lag_frames": 2,
+   "lag_ms": 67.8
+  }
+ },
+ "jumps": [
+  {
+   "t": 0.475,
+   "side": "L",
+   "who": "game",
+   "m": 8.625
+  },
+  {
+   "t": 0.475,
+   "side": "R",
+   "who": "game",
+   "m": 9.857
+  },
+  {
+   "t": 0.503,
+   "side": "L",
+   "who": "game",
+   "m": 18.76
+  },
+  {
+   "t": 0.503,
+   "side": "R",
+   "who": "game",
+   "m": 21.443
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand trails the controller by 2 frames (67.8 ms); the game's right hand trails the controller by 2 frames (67.8 ms); the game's hand jumped 4 times while the controller was calm.",
+ "file": "the-darkness-vr_20261228-165719.ghl"
+}
