@@ -619,11 +619,12 @@
     "64% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)",
     "the pose is read 0.54 times per picture: less often than pictures are drawn"
    ],
-   "count": 1,
+   "count": 2,
    "first_seen": "2026-12-28",
    "games": {
     "mad-max-vr": [
-     "2026-12-28_11-26-21_openxr-openxr-simulator-runtime"
+     "2026-12-28_11-26-21_openxr-openxr-simulator-runtime",
+     "2026-12-28_11-48-55_openxr-openxr-simulator-runtime"
     ]
    },
    "labels": {},
@@ -5295,6 +5296,11 @@
   "2026-12-28_11-34-59_openxr-openxr-simulator-runtime": {
    "game": "mad-max-vr",
    "pattern": "e2783611d1",
+   "runtime": "openxr-openxr-simulator-runtime"
+  },
+  "2026-12-28_11-48-55_openxr-openxr-simulator-runtime": {
+   "game": "mad-max-vr",
+   "pattern": "4418af7891",
    "runtime": "openxr-openxr-simulator-runtime"
   }
  },
