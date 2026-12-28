@@ -1,6 +1,6 @@
 # What the numbers say about jittery and smooth VR cameras
 
-Rebuilt 2026-12-28 11:50 from 620 sessions boiled down to 85 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
+Rebuilt 2026-12-28 11:53 from 621 sessions boiled down to 85 patterns. A pattern is one way a mod behaved; sessions that behaved the same way count as one. A pattern is grouped as jittery or smooth by the checker's own verdict, unless the person wearing the headset said otherwise with `file_jitter.py label`, which outranks it. Every line is `[measured]` on our own mods.
 
 ## Across every game, headset simulator
 
@@ -88,8 +88,8 @@ Nothing to compare yet: it needs at least one labelled jittery and one labelled 
 | `96a5808884` | unlabelled | VR, headset or simulator not recorded | 10 | visceral-re8-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 70 | JITTER |
 | `6c1a63c27b` | unlabelled | VR, headset or simulator not recorded | 5 | visceral-re8-vr | 1 | 1 | 0 | 0 | 0.2 | 0 | 70 | JITTER |
 | `27fb069e4c` | unlabelled | headset simulator | 3 | the-darkness-vr | 1 | 1 | 1 | 1 | 0 | 0 | 60 | JITTER |
+| `4418af7891` | unlabelled | headset simulator | 3 | mad-max-vr | 1 | 0.55 | 0.8 | 0.65 | 0 | 6 | 170 | JITTER |
 | `36b17cb6a5` | unlabelled | real headset | 2 | the-darkness-vr | 1 | 1 | 0 | 0 | 0.3 | 0 | 60 | JITTER |
-| `4418af7891` | unlabelled | headset simulator | 2 | mad-max-vr | 1 | 0.55 | 0.8 | 0.65 | 0 | 6 | 170 | JITTER |
 | `7567440f0f` | unlabelled | VR, headset or simulator not recorded | 2 | visceral-re8-vr | 1 | 1 | 0.05 | 0 | 0.3 | 0 | 70 | JITTER |
 | `8512cfa996` | unlabelled | headset simulator | 2 | the-darkness-vr | 1 | 1 | 1 | 1 | 0 | 0 | 75 | JITTER |
 | `a59d640404` | unlabelled | real headset | 2 | the-darkness-vr | 1 | 1 | 0.05 | 0.05 | 0.3 | 0 | 50 | JITTER |
