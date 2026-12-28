@@ -25,6 +25,32 @@
     "verdict": "JITTER"
    }
   },
+  "0c2dc55fb9": {
+   "causes": [
+    "61% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)",
+    "the pose is read 0.53 times per picture: less often than pictures are drawn"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-28",
+   "games": {
+    "mad-max-vr": [
+     "2026-12-28_10-24-20_openxr-openxr-simulator-runtime"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2026-12-28",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 0.8,
+    "lag_share": 0.0,
+    "pictures_per_s": 170.0,
+    "place": "simulator",
+    "pose_age_ms": 4.0,
+    "pose_per_picture": 0.55,
+    "stale_pose_share": 0.6,
+    "verdict": "JITTER"
+   }
+  },
   "1355201647": {
    "causes": [
     "98% of pose reads returned the same pose as the read before while the head was turning: the runtime handed a stale pose (the pose is read at the wrong moment, or from a cached copy, not once per frame after waiting for the frame)"
@@ -5146,6 +5172,11 @@
   "2026-12-28_10-12-58_openxr-openxr-simulator-runtime": {
    "game": "mad-max-vr",
    "pattern": null,
+   "runtime": "openxr-openxr-simulator-runtime"
+  },
+  "2026-12-28_10-24-20_openxr-openxr-simulator-runtime": {
+   "game": "mad-max-vr",
+   "pattern": "0c2dc55fb9",
    "runtime": "openxr-openxr-simulator-runtime"
   }
  },
