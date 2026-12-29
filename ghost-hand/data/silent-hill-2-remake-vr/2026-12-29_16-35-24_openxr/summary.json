@@ -1,0 +1,323 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 26659,
+ "seconds": 413.69,
+ "frames_per_s": 64.4,
+ "set_down_s": 303.8,
+ "hands": {
+  "L": {
+   "frames": 5948,
+   "usual_m": 0.1328,
+   "wander_p95_m": 0.0399,
+   "wander_max_m": 0.1247,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 5948,
+   "usual_m": 0.0935,
+   "wander_p95_m": 0.0089,
+   "wander_max_m": 0.0193,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 73.522,
+   "side": "L",
+   "who": "controller",
+   "m": 1.47
+  },
+  {
+   "t": 73.522,
+   "side": "R",
+   "who": "controller",
+   "m": 1.47
+  },
+  {
+   "t": 73.681,
+   "side": "L",
+   "who": "controller",
+   "m": 0.532
+  },
+  {
+   "t": 73.681,
+   "side": "R",
+   "who": "controller",
+   "m": 0.559
+  },
+  {
+   "t": 97.113,
+   "side": "R",
+   "who": "controller",
+   "m": 0.123
+  },
+  {
+   "t": 128.18,
+   "side": "R",
+   "who": "controller",
+   "m": 0.119
+  },
+  {
+   "t": 138.578,
+   "side": "L",
+   "who": "game",
+   "m": 0.133
+  },
+  {
+   "t": 139.561,
+   "side": "L",
+   "who": "game",
+   "m": 0.21
+  },
+  {
+   "t": 168.293,
+   "side": "R",
+   "who": "controller",
+   "m": 0.111
+  },
+  {
+   "t": 178.651,
+   "side": "L",
+   "who": "game",
+   "m": 0.133
+  },
+  {
+   "t": 179.633,
+   "side": "L",
+   "who": "game",
+   "m": 0.225
+  },
+  {
+   "t": 195.457,
+   "side": "R",
+   "who": "controller",
+   "m": 0.101
+  },
+  {
+   "t": 225.874,
+   "side": "L",
+   "who": "game",
+   "m": 0.133
+  },
+  {
+   "t": 226.859,
+   "side": "L",
+   "who": "game",
+   "m": 0.228
+  },
+  {
+   "t": 234.194,
+   "side": "R",
+   "who": "controller",
+   "m": 0.122
+  },
+  {
+   "t": 244.58,
+   "side": "L",
+   "who": "game",
+   "m": 0.133
+  },
+  {
+   "t": 245.587,
+   "side": "L",
+   "who": "game",
+   "m": 0.232
+  },
+  {
+   "t": 252.198,
+   "side": "R",
+   "who": "controller",
+   "m": 0.123
+  },
+  {
+   "t": 276.669,
+   "side": "R",
+   "who": "controller",
+   "m": 0.109
+  },
+  {
+   "t": 288.028,
+   "side": "L",
+   "who": "game",
+   "m": 0.232
+  },
+  {
+   "t": 294.606,
+   "side": "R",
+   "who": "controller",
+   "m": 0.122
+  },
+  {
+   "t": 365.019,
+   "side": "R",
+   "who": "controller",
+   "m": 0.111
+  },
+  {
+   "t": 369.864,
+   "side": "L",
+   "who": "game",
+   "m": 0.133
+  },
+  {
+   "t": 372.482,
+   "side": "L",
+   "who": "game",
+   "m": 0.15
+  },
+  {
+   "t": 374.957,
+   "side": "L",
+   "who": "game",
+   "m": 0.149
+  },
+  {
+   "t": 380.687,
+   "side": "R",
+   "who": "controller",
+   "m": 0.158
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.001,
+   "side": "L",
+   "s": 73.521,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.001,
+   "side": "R",
+   "s": 73.521,
+   "hands_m": 0.0,
+   "stacked": true
+  }
+ ],
+ "attempts": [
+  {
+   "n": 1,
+   "gesture": "mag",
+   "t": 132.125,
+   "s": 6.432,
+   "outcome": "done",
+   "done": true,
+   "apart_m": 0.2708,
+   "left_travel_m": 0.3826,
+   "gun_moved_m": 0.0034,
+   "need_m": 0.18,
+   "lost": 0,
+   "jumps": 0,
+   "why": "finished"
+  },
+  {
+   "n": 2,
+   "gesture": "mag",
+   "t": 172.24,
+   "s": 6.392,
+   "outcome": "done",
+   "done": true,
+   "apart_m": 0.257,
+   "left_travel_m": 0.3828,
+   "gun_moved_m": 0.0039,
+   "need_m": 0.18,
+   "lost": 0,
+   "jumps": 0,
+   "why": "finished"
+  },
+  {
+   "n": 3,
+   "gesture": "mag",
+   "t": 199.442,
+   "s": 26.412,
+   "outcome": "done",
+   "done": true,
+   "apart_m": 0.2536,
+   "left_travel_m": 0.3824,
+   "gun_moved_m": 0.0024,
+   "need_m": 0.18,
+   "lost": 0,
+   "jumps": 0,
+   "why": "finished"
+  },
+  {
+   "n": 4,
+   "gesture": "mag",
+   "t": 238.16,
+   "s": 6.401,
+   "outcome": "done",
+   "done": true,
+   "apart_m": 0.2499,
+   "left_travel_m": 0.3829,
+   "gun_moved_m": 0.004,
+   "need_m": 0.18,
+   "lost": 0,
+   "jumps": 0,
+   "why": "finished"
+  },
+  {
+   "n": 5,
+   "gesture": "mag",
+   "t": 280.627,
+   "s": 6.403,
+   "outcome": "done",
+   "done": true,
+   "apart_m": 0.2499,
+   "left_travel_m": 0.3828,
+   "gun_moved_m": 0.0037,
+   "need_m": 0.18,
+   "lost": 0,
+   "jumps": 0,
+   "why": "finished"
+  },
+  {
+   "n": 6,
+   "gesture": "mag",
+   "t": 368.83,
+   "s": 1.015,
+   "outcome": "done",
+   "done": true,
+   "apart_m": 0.2657,
+   "left_travel_m": 0.3062,
+   "gun_moved_m": 0.0034,
+   "need_m": 0.18,
+   "lost": 0,
+   "jumps": 0,
+   "why": "finished"
+  },
+  {
+   "n": 7,
+   "gesture": "slide",
+   "t": 372.482,
+   "s": 1.958,
+   "outcome": "done",
+   "done": true,
+   "apart_m": 0.1164,
+   "left_travel_m": 0.1598,
+   "gun_moved_m": 0.0031,
+   "lost": 0,
+   "jumps": 1,
+   "why": "finished"
+  },
+  {
+   "n": 8,
+   "gesture": "slide",
+   "t": 374.457,
+   "s": 0.499,
+   "outcome": "cancel",
+   "done": false,
+   "apart_m": 0.0115,
+   "left_travel_m": 0.0239,
+   "gun_moved_m": 0.004,
+   "lost": 0,
+   "jumps": 0,
+   "why": "not judged: the mod does not log how far it needs (gh.value('<g>_need', metres))"
+  }
+ ],
+ "quality": "good",
+ "verdict": "mag: 6 of 6 finished; slide: 1 of 2 finished; most misses: not judged (1 of 1); the game's left hand wanders up to 4.0 cm from its usual place; the game's hand jumped 12 times while the controller was calm; a controller jumped 14 times (tracking glitches); tracking lost 2 times, 2 with the hands stacked (occlusion). (304 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261229-162830.ghl"
+}
