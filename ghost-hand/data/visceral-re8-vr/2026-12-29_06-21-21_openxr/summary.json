@@ -1,0 +1,37 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 18448,
+ "seconds": 326.68,
+ "frames_per_s": 56.5,
+ "set_down_s": 321.7,
+ "hands": {
+  "L": {
+   "frames": 275,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0001,
+   "wander_max_m": 0.0001,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 275,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0013,
+   "wander_max_m": 0.0016
+  }
+ },
+ "jumps": [
+  {
+   "t": 104.505,
+   "side": "L",
+   "who": "controller",
+   "m": 0.498
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "a controller jumped 1 times (tracking glitches). (322 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261229-061555.ghl"
+}
