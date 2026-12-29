@@ -1,0 +1,68 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 43979,
+ "seconds": 667.21,
+ "frames_per_s": 65.9,
+ "set_down_s": 665.1,
+ "hands": {
+  "L": {
+   "frames": 105,
+   "usual_m": 0.1328,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.0002
+  },
+  "R": {
+   "frames": 105,
+   "usual_m": 0.0935,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 0.0001
+  }
+ },
+ "jumps": [
+  {
+   "t": 382.258,
+   "side": "L",
+   "who": "controller",
+   "m": 1.47
+  },
+  {
+   "t": 382.258,
+   "side": "R",
+   "who": "controller",
+   "m": 1.47
+  },
+  {
+   "t": 382.733,
+   "side": "L",
+   "who": "controller",
+   "m": 0.149
+  },
+  {
+   "t": 382.733,
+   "side": "R",
+   "who": "controller",
+   "m": 0.149
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.001,
+   "side": "L",
+   "s": 382.257,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.001,
+   "side": "R",
+   "s": 382.257,
+   "hands_m": 0.0,
+   "stacked": true
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "a controller jumped 4 times (tracking glitches); tracking lost 2 times, 2 with the hands stacked (occlusion). (665 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20261229-180810.ghl"
+}
