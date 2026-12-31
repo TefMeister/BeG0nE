@@ -1,0 +1,1215 @@
+{
+ "game": "visceral-re8-vr",
+ "runtime": "openxr",
+ "frames": 151993,
+ "seconds": 3290.43,
+ "frames_per_s": 46.2,
+ "set_down_s": 2297.9,
+ "hands": {
+  "L": {
+   "frames": 45103,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.01,
+   "wander_max_m": 0.1727,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 45103,
+   "usual_m": 0.0806,
+   "wander_p95_m": 0.0014,
+   "wander_max_m": 0.1239,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 81.333,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 115.272,
+   "side": "R",
+   "who": "game",
+   "m": 0.102
+  },
+  {
+   "t": 154.072,
+   "side": "L",
+   "who": "controller",
+   "m": 0.595
+  },
+  {
+   "t": 154.072,
+   "side": "R",
+   "who": "controller",
+   "m": 0.295
+  },
+  {
+   "t": 154.397,
+   "side": "L",
+   "who": "controller",
+   "m": 0.061
+  },
+  {
+   "t": 155.72,
+   "side": "L",
+   "who": "game",
+   "m": 0.075
+  },
+  {
+   "t": 184.528,
+   "side": "R",
+   "who": "game",
+   "m": 0.104
+  },
+  {
+   "t": 192.445,
+   "side": "R",
+   "who": "game",
+   "m": 0.127
+  },
+  {
+   "t": 200.147,
+   "side": "R",
+   "who": "game",
+   "m": 0.12
+  },
+  {
+   "t": 248.56,
+   "side": "L",
+   "who": "controller",
+   "m": 0.591
+  },
+  {
+   "t": 248.56,
+   "side": "R",
+   "who": "controller",
+   "m": 0.296
+  },
+  {
+   "t": 250.149,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 307.183,
+   "side": "L",
+   "who": "controller",
+   "m": 0.595
+  },
+  {
+   "t": 307.183,
+   "side": "R",
+   "who": "controller",
+   "m": 0.295
+  },
+  {
+   "t": 308.817,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 398.511,
+   "side": "L",
+   "who": "controller",
+   "m": 0.597
+  },
+  {
+   "t": 398.511,
+   "side": "R",
+   "who": "controller",
+   "m": 0.283
+  },
+  {
+   "t": 407.831,
+   "side": "L",
+   "who": "controller",
+   "m": 0.68
+  },
+  {
+   "t": 419.59,
+   "side": "L",
+   "who": "game",
+   "m": 0.085
+  },
+  {
+   "t": 444.456,
+   "side": "L",
+   "who": "controller",
+   "m": 0.703
+  },
+  {
+   "t": 496.089,
+   "side": "L",
+   "who": "controller",
+   "m": 0.866
+  },
+  {
+   "t": 502.177,
+   "side": "L",
+   "who": "controller",
+   "m": 0.704
+  },
+  {
+   "t": 504.97,
+   "side": "L",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 504.992,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 505.013,
+   "side": "L",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 518.136,
+   "side": "L",
+   "who": "controller",
+   "m": 0.864
+  },
+  {
+   "t": 564.019,
+   "side": "L",
+   "who": "controller",
+   "m": 0.735
+  },
+  {
+   "t": 573.359,
+   "side": "R",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 580.849,
+   "side": "R",
+   "who": "controller",
+   "m": 0.08
+  },
+  {
+   "t": 605.272,
+   "side": "R",
+   "who": "controller",
+   "m": 0.094
+  },
+  {
+   "t": 610.984,
+   "side": "R",
+   "who": "controller",
+   "m": 0.074
+  },
+  {
+   "t": 687.058,
+   "side": "L",
+   "who": "controller",
+   "m": 0.581
+  },
+  {
+   "t": 693.107,
+   "side": "L",
+   "who": "controller",
+   "m": 0.703
+  },
+  {
+   "t": 705.235,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 740.604,
+   "side": "L",
+   "who": "controller",
+   "m": 0.612
+  },
+  {
+   "t": 755.457,
+   "side": "L",
+   "who": "controller",
+   "m": 0.321
+  },
+  {
+   "t": 761.639,
+   "side": "L",
+   "who": "controller",
+   "m": 0.702
+  },
+  {
+   "t": 774.423,
+   "side": "L",
+   "who": "game",
+   "m": 0.075
+  },
+  {
+   "t": 820.736,
+   "side": "L",
+   "who": "controller",
+   "m": 0.611
+  },
+  {
+   "t": 837.528,
+   "side": "L",
+   "who": "controller",
+   "m": 0.299
+  },
+  {
+   "t": 877.154,
+   "side": "L",
+   "who": "controller",
+   "m": 0.301
+  },
+  {
+   "t": 880.787,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 880.837,
+   "side": "L",
+   "who": "controller",
+   "m": 0.066
+  },
+  {
+   "t": 917.465,
+   "side": "L",
+   "who": "controller",
+   "m": 0.316
+  },
+  {
+   "t": 923.533,
+   "side": "L",
+   "who": "controller",
+   "m": 0.703
+  },
+  {
+   "t": 935.24,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 992.799,
+   "side": "R",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 1022.016,
+   "side": "L",
+   "who": "controller",
+   "m": 0.32
+  },
+  {
+   "t": 1028.082,
+   "side": "L",
+   "who": "controller",
+   "m": 0.704
+  },
+  {
+   "t": 1039.764,
+   "side": "L",
+   "who": "game",
+   "m": 0.075
+  },
+  {
+   "t": 1083.581,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 1132.655,
+   "side": "L",
+   "who": "controller",
+   "m": 0.317
+  },
+  {
+   "t": 1138.755,
+   "side": "L",
+   "who": "controller",
+   "m": 0.702
+  },
+  {
+   "t": 1149.063,
+   "side": "L",
+   "who": "controller",
+   "m": 0.066
+  },
+  {
+   "t": 1150.405,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 1192.013,
+   "side": "L",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 1227.231,
+   "side": "L",
+   "who": "controller",
+   "m": 0.302
+  },
+  {
+   "t": 1272.276,
+   "side": "L",
+   "who": "controller",
+   "m": 0.294
+  },
+  {
+   "t": 1311.129,
+   "side": "L",
+   "who": "controller",
+   "m": 0.293
+  },
+  {
+   "t": 1321.98,
+   "side": "L",
+   "who": "controller",
+   "m": 0.304
+  },
+  {
+   "t": 1413.23,
+   "side": "L",
+   "who": "controller",
+   "m": 0.687
+  },
+  {
+   "t": 1434.974,
+   "side": "L",
+   "who": "controller",
+   "m": 0.784
+  },
+  {
+   "t": 1446.792,
+   "side": "L",
+   "who": "controller",
+   "m": 0.676
+  },
+  {
+   "t": 1468.309,
+   "side": "L",
+   "who": "controller",
+   "m": 0.734
+  },
+  {
+   "t": 1474.366,
+   "side": "L",
+   "who": "controller",
+   "m": 0.705
+  },
+  {
+   "t": 1477.145,
+   "side": "L",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 1477.166,
+   "side": "L",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 1477.192,
+   "side": "L",
+   "who": "controller",
+   "m": 0.066
+  },
+  {
+   "t": 1477.22,
+   "side": "L",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 1477.246,
+   "side": "L",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 1513.468,
+   "side": "L",
+   "who": "game",
+   "m": 0.069
+  },
+  {
+   "t": 1520.061,
+   "side": "L",
+   "who": "controller",
+   "m": 0.84
+  },
+  {
+   "t": 1603.954,
+   "side": "R",
+   "who": "controller",
+   "m": 0.061
+  },
+  {
+   "t": 1603.994,
+   "side": "R",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 1726.258,
+   "side": "L",
+   "who": "controller",
+   "m": 0.695
+  },
+  {
+   "t": 1736.863,
+   "side": "L",
+   "who": "game",
+   "m": 0.139
+  },
+  {
+   "t": 1746.354,
+   "side": "L",
+   "who": "game",
+   "m": 0.161
+  },
+  {
+   "t": 1763.613,
+   "side": "L",
+   "who": "controller",
+   "m": 0.864
+  },
+  {
+   "t": 1769.724,
+   "side": "L",
+   "who": "controller",
+   "m": 0.703
+  },
+  {
+   "t": 1787.826,
+   "side": "L",
+   "who": "game",
+   "m": 0.159
+  },
+  {
+   "t": 1809.191,
+   "side": "L",
+   "who": "controller",
+   "m": 0.687
+  },
+  {
+   "t": 1832.126,
+   "side": "L",
+   "who": "controller",
+   "m": 0.304
+  },
+  {
+   "t": 1855.137,
+   "side": "L",
+   "who": "controller",
+   "m": 0.303
+  },
+  {
+   "t": 1881.759,
+   "side": "L",
+   "who": "controller",
+   "m": 0.317
+  },
+  {
+   "t": 1887.834,
+   "side": "L",
+   "who": "controller",
+   "m": 0.704
+  },
+  {
+   "t": 1912.157,
+   "side": "L",
+   "who": "controller",
+   "m": 0.747
+  },
+  {
+   "t": 1930.932,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 1941.523,
+   "side": "L",
+   "who": "game",
+   "m": 0.139
+  },
+  {
+   "t": 1951.088,
+   "side": "L",
+   "who": "game",
+   "m": 0.163
+  },
+  {
+   "t": 2032.02,
+   "side": "L",
+   "who": "controller",
+   "m": 0.866
+  },
+  {
+   "t": 2038.054,
+   "side": "L",
+   "who": "controller",
+   "m": 0.703
+  },
+  {
+   "t": 2051.724,
+   "side": "L",
+   "who": "game",
+   "m": 0.088
+  },
+  {
+   "t": 2081.071,
+   "side": "L",
+   "who": "controller",
+   "m": 0.787
+  },
+  {
+   "t": 2087.135,
+   "side": "L",
+   "who": "controller",
+   "m": 0.705
+  },
+  {
+   "t": 2090.019,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 2090.039,
+   "side": "L",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 2090.06,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 2131.036,
+   "side": "L",
+   "who": "controller",
+   "m": 0.841
+  },
+  {
+   "t": 2138.985,
+   "side": "L",
+   "who": "controller",
+   "m": 0.705
+  },
+  {
+   "t": 2140.639,
+   "side": "L",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 2140.682,
+   "side": "L",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 2140.704,
+   "side": "L",
+   "who": "controller",
+   "m": 0.061
+  },
+  {
+   "t": 2153.676,
+   "side": "L",
+   "who": "game",
+   "m": 0.174
+  },
+  {
+   "t": 2168.98,
+   "side": "L",
+   "who": "game",
+   "m": 0.139
+  },
+  {
+   "t": 2172.915,
+   "side": "L",
+   "who": "game",
+   "m": 0.061
+  },
+  {
+   "t": 2174.733,
+   "side": "R",
+   "who": "game",
+   "m": 0.098
+  },
+  {
+   "t": 2178.631,
+   "side": "L",
+   "who": "game",
+   "m": 0.139
+  },
+  {
+   "t": 2178.714,
+   "side": "L",
+   "who": "controller",
+   "m": 0.807
+  },
+  {
+   "t": 2187.75,
+   "side": "L",
+   "who": "game",
+   "m": 0.174
+  },
+  {
+   "t": 2198.647,
+   "side": "L",
+   "who": "game",
+   "m": 0.186
+  },
+  {
+   "t": 2200.771,
+   "side": "R",
+   "who": "game",
+   "m": 0.097
+  },
+  {
+   "t": 2204.6,
+   "side": "L",
+   "who": "game",
+   "m": 0.139
+  },
+  {
+   "t": 2209.412,
+   "side": "L",
+   "who": "controller",
+   "m": 0.778
+  },
+  {
+   "t": 2209.516,
+   "side": "L",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 2209.538,
+   "side": "L",
+   "who": "controller",
+   "m": 0.071
+  },
+  {
+   "t": 2209.56,
+   "side": "L",
+   "who": "controller",
+   "m": 0.074
+  },
+  {
+   "t": 2209.579,
+   "side": "L",
+   "who": "controller",
+   "m": 0.076
+  },
+  {
+   "t": 2209.596,
+   "side": "L",
+   "who": "controller",
+   "m": 0.075
+  },
+  {
+   "t": 2209.639,
+   "side": "L",
+   "who": "controller",
+   "m": 0.073
+  },
+  {
+   "t": 2209.658,
+   "side": "L",
+   "who": "controller",
+   "m": 0.07
+  },
+  {
+   "t": 2209.683,
+   "side": "L",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 2209.701,
+   "side": "L",
+   "who": "controller",
+   "m": 0.06
+  },
+  {
+   "t": 2215.569,
+   "side": "L",
+   "who": "game",
+   "m": 0.064
+  },
+  {
+   "t": 2218.611,
+   "side": "L",
+   "who": "game",
+   "m": 0.186
+  },
+  {
+   "t": 2330.414,
+   "side": "L",
+   "who": "controller",
+   "m": 0.946
+  },
+  {
+   "t": 2367.758,
+   "side": "L",
+   "who": "controller",
+   "m": 0.693
+  },
+  {
+   "t": 2367.845,
+   "side": "L",
+   "who": "controller",
+   "m": 0.068
+  },
+  {
+   "t": 2367.867,
+   "side": "L",
+   "who": "controller",
+   "m": 0.076
+  },
+  {
+   "t": 2367.887,
+   "side": "L",
+   "who": "controller",
+   "m": 0.081
+  },
+  {
+   "t": 2367.907,
+   "side": "L",
+   "who": "controller",
+   "m": 0.082
+  },
+  {
+   "t": 2367.95,
+   "side": "L",
+   "who": "controller",
+   "m": 0.081
+  },
+  {
+   "t": 2367.971,
+   "side": "L",
+   "who": "controller",
+   "m": 0.076
+  },
+  {
+   "t": 2367.996,
+   "side": "L",
+   "who": "controller",
+   "m": 0.068
+  },
+  {
+   "t": 2397.143,
+   "side": "L",
+   "who": "controller",
+   "m": 1.039
+  },
+  {
+   "t": 2406.284,
+   "side": "L",
+   "who": "controller",
+   "m": 0.692
+  },
+  {
+   "t": 2406.355,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 2406.382,
+   "side": "L",
+   "who": "controller",
+   "m": 0.075
+  },
+  {
+   "t": 2406.409,
+   "side": "L",
+   "who": "controller",
+   "m": 0.083
+  },
+  {
+   "t": 2406.435,
+   "side": "L",
+   "who": "controller",
+   "m": 0.088
+  },
+  {
+   "t": 2406.459,
+   "side": "L",
+   "who": "controller",
+   "m": 0.089
+  },
+  {
+   "t": 2406.481,
+   "side": "L",
+   "who": "controller",
+   "m": 0.087
+  },
+  {
+   "t": 2406.505,
+   "side": "L",
+   "who": "controller",
+   "m": 0.082
+  },
+  {
+   "t": 2406.528,
+   "side": "L",
+   "who": "controller",
+   "m": 0.075
+  },
+  {
+   "t": 2406.549,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 2435.591,
+   "side": "L",
+   "who": "controller",
+   "m": 1.095
+  },
+  {
+   "t": 2444.811,
+   "side": "L",
+   "who": "controller",
+   "m": 0.681
+  },
+  {
+   "t": 2474.879,
+   "side": "L",
+   "who": "controller",
+   "m": 0.825
+  },
+  {
+   "t": 2484.148,
+   "side": "L",
+   "who": "controller",
+   "m": 0.674
+  },
+  {
+   "t": 2484.257,
+   "side": "L",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 2484.278,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 2484.302,
+   "side": "L",
+   "who": "controller",
+   "m": 0.064
+  },
+  {
+   "t": 2484.326,
+   "side": "L",
+   "who": "controller",
+   "m": 0.06
+  },
+  {
+   "t": 2514.695,
+   "side": "L",
+   "who": "controller",
+   "m": 0.925
+  },
+  {
+   "t": 2531.682,
+   "side": "L",
+   "who": "controller",
+   "m": 0.69
+  },
+  {
+   "t": 2559.277,
+   "side": "L",
+   "who": "controller",
+   "m": 1.024
+  },
+  {
+   "t": 2565.352,
+   "side": "L",
+   "who": "controller",
+   "m": 0.703
+  },
+  {
+   "t": 2579.437,
+   "side": "R",
+   "who": "game",
+   "m": 0.156
+  },
+  {
+   "t": 2626.708,
+   "side": "L",
+   "who": "controller",
+   "m": 0.882
+  },
+  {
+   "t": 2626.708,
+   "side": "R",
+   "who": "controller",
+   "m": 0.097
+  },
+  {
+   "t": 2632.794,
+   "side": "L",
+   "who": "controller",
+   "m": 0.461
+  },
+  {
+   "t": 2632.794,
+   "side": "R",
+   "who": "controller",
+   "m": 0.282
+  },
+  {
+   "t": 2638.85,
+   "side": "L",
+   "who": "controller",
+   "m": 0.593
+  },
+  {
+   "t": 2638.85,
+   "side": "R",
+   "who": "controller",
+   "m": 0.362
+  },
+  {
+   "t": 2650.134,
+   "side": "L",
+   "who": "controller",
+   "m": 0.461
+  },
+  {
+   "t": 2650.134,
+   "side": "R",
+   "who": "controller",
+   "m": 0.282
+  },
+  {
+   "t": 2660.122,
+   "side": "L",
+   "who": "controller",
+   "m": 0.168
+  },
+  {
+   "t": 2660.122,
+   "side": "R",
+   "who": "controller",
+   "m": 0.098
+  },
+  {
+   "t": 2661.706,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 2682.244,
+   "side": "L",
+   "who": "controller",
+   "m": 0.595
+  },
+  {
+   "t": 2798.994,
+   "side": "L",
+   "who": "controller",
+   "m": 0.587
+  },
+  {
+   "t": 2800.608,
+   "side": "L",
+   "who": "game",
+   "m": 0.075
+  },
+  {
+   "t": 2820.04,
+   "side": "L",
+   "who": "controller",
+   "m": 0.596
+  },
+  {
+   "t": 2867.378,
+   "side": "L",
+   "who": "controller",
+   "m": 0.579
+  },
+  {
+   "t": 2869.017,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 2901.403,
+   "side": "L",
+   "who": "controller",
+   "m": 0.582
+  },
+  {
+   "t": 2901.403,
+   "side": "R",
+   "who": "controller",
+   "m": 0.294
+  },
+  {
+   "t": 2901.675,
+   "side": "L",
+   "who": "controller",
+   "m": 0.062
+  },
+  {
+   "t": 2903.036,
+   "side": "L",
+   "who": "game",
+   "m": 0.075
+  },
+  {
+   "t": 2936.639,
+   "side": "R",
+   "who": "game",
+   "m": 0.069
+  },
+  {
+   "t": 2959.768,
+   "side": "L",
+   "who": "controller",
+   "m": 0.597
+  },
+  {
+   "t": 2959.768,
+   "side": "R",
+   "who": "controller",
+   "m": 0.298
+  },
+  {
+   "t": 2961.369,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 3017.992,
+   "side": "L",
+   "who": "controller",
+   "m": 0.597
+  },
+  {
+   "t": 3017.992,
+   "side": "R",
+   "who": "controller",
+   "m": 0.295
+  },
+  {
+   "t": 3019.594,
+   "side": "L",
+   "who": "game",
+   "m": 0.075
+  },
+  {
+   "t": 3076.178,
+   "side": "L",
+   "who": "controller",
+   "m": 0.595
+  },
+  {
+   "t": 3076.178,
+   "side": "R",
+   "who": "controller",
+   "m": 0.291
+  },
+  {
+   "t": 3077.776,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 3119.84,
+   "side": "R",
+   "who": "game",
+   "m": 0.072
+  },
+  {
+   "t": 3144.493,
+   "side": "L",
+   "who": "controller",
+   "m": 0.596
+  },
+  {
+   "t": 3144.493,
+   "side": "R",
+   "who": "controller",
+   "m": 0.294
+  },
+  {
+   "t": 3144.755,
+   "side": "L",
+   "who": "controller",
+   "m": 0.06
+  },
+  {
+   "t": 3146.091,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  },
+  {
+   "t": 3225.062,
+   "side": "L",
+   "who": "controller",
+   "m": 0.596
+  },
+  {
+   "t": 3225.062,
+   "side": "R",
+   "who": "controller",
+   "m": 0.296
+  },
+  {
+   "t": 3225.315,
+   "side": "L",
+   "who": "controller",
+   "m": 0.06
+  },
+  {
+   "t": 3226.673,
+   "side": "L",
+   "who": "game",
+   "m": 0.074
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's hand jumped 44 times while the controller was calm; a controller jumped 153 times (tracking glitches). (2298 s with the controllers set down or asleep left out.)",
+ "file": "visceral-re8-vr_20261231-045845.ghl"
+}
