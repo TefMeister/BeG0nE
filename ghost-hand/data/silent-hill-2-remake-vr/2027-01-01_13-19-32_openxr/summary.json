@@ -1,0 +1,132 @@
+{
+ "game": "silent-hill-2-remake-vr",
+ "runtime": "openxr",
+ "frames": 12119,
+ "seconds": 156.2,
+ "frames_per_s": 77.6,
+ "set_down_s": 133.6,
+ "hands": {
+  "L": {
+   "frames": 1521,
+   "usual_m": 0.1328,
+   "wander_p95_m": 0.1637,
+   "wander_max_m": 0.2836,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 1521,
+   "usual_m": 0.0935,
+   "wander_p95_m": 0.0045,
+   "wander_max_m": 0.0431,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 82.976,
+   "side": "L",
+   "who": "controller",
+   "m": 1.242
+  },
+  {
+   "t": 82.976,
+   "side": "R",
+   "who": "controller",
+   "m": 1.324
+  },
+  {
+   "t": 83.492,
+   "side": "R",
+   "who": "controller",
+   "m": 0.122
+  },
+  {
+   "t": 112.092,
+   "side": "R",
+   "who": "game",
+   "m": 0.079
+  },
+  {
+   "t": 113.445,
+   "side": "R",
+   "who": "controller",
+   "m": 0.123
+  },
+  {
+   "t": 116.073,
+   "side": "R",
+   "who": "controller",
+   "m": 0.52
+  },
+  {
+   "t": 130.454,
+   "side": "R",
+   "who": "controller",
+   "m": 0.52
+  },
+  {
+   "t": 133.055,
+   "side": "R",
+   "who": "controller",
+   "m": 0.52
+  },
+  {
+   "t": 141.138,
+   "side": "L",
+   "who": "game",
+   "m": 0.358
+  },
+  {
+   "t": 141.138,
+   "side": "R",
+   "who": "controller",
+   "m": 0.52
+  },
+  {
+   "t": 148.428,
+   "side": "L",
+   "who": "game",
+   "m": 0.507
+  },
+  {
+   "t": 148.428,
+   "side": "R",
+   "who": "game",
+   "m": 0.115
+  },
+  {
+   "t": 151.852,
+   "side": "R",
+   "who": "controller",
+   "m": 0.52
+  },
+  {
+   "t": 153.491,
+   "side": "R",
+   "who": "controller",
+   "m": 0.52
+  }
+ ],
+ "tracking": [
+  {
+   "t": 0.0,
+   "side": "L",
+   "s": 82.976,
+   "hands_m": 0.0,
+   "stacked": true
+  },
+  {
+   "t": 0.0,
+   "side": "R",
+   "s": 82.976,
+   "hands_m": 0.0,
+   "stacked": true
+  }
+ ],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's left hand wanders up to 16.4 cm from its usual place; the game's hand jumped 4 times while the controller was calm; a controller jumped 10 times (tracking glitches); tracking lost 2 times, 2 with the hands stacked (occlusion). (134 s with the controllers set down or asleep left out.)",
+ "file": "silent-hill-2-remake-vr_20270101-131656.ghl"
+}
