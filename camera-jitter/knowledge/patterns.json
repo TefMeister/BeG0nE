@@ -1395,6 +1395,31 @@
     "verdict": "JITTER"
    }
   },
+  "a2fb63286a": {
+   "causes": [
+    "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
+   ],
+   "count": 1,
+   "first_seen": "2027-01-01",
+   "games": {
+    "the-darkness-vr": [
+     "2027-01-01_21-36-03_openxr-headset"
+    ]
+   },
+   "labels": {},
+   "last_seen": "2027-01-01",
+   "values": {
+    "camera_per_picture": 1.0,
+    "held_share": 0.05,
+    "lag_share": 0.3,
+    "pictures_per_s": 65.0,
+    "place": "headset",
+    "pose_age_ms": 0.0,
+    "pose_per_picture": 1.0,
+    "stale_pose_share": 0.05,
+    "verdict": "JITTER"
+   }
+  },
   "a59d640404": {
    "causes": [
     "the camera held still on some pictures although it was written and the pose was fresh: the value written did not change, so look at what sits between the pose and the camera (a smoothing step, a rounding, a once-per-tick game update)"
@@ -5993,6 +6018,11 @@
    "game": "the-darkness-vr",
    "pattern": null,
    "runtime": "openxr-sim"
+  },
+  "2027-01-01_21-36-03_openxr-headset": {
+   "game": "the-darkness-vr",
+   "pattern": "a2fb63286a",
+   "runtime": "openxr-headset"
   }
  },
  "version": 1
