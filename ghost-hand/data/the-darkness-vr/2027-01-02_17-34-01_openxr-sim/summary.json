@@ -1,0 +1,116 @@
+{
+ "game": "the-darkness-vr",
+ "runtime": "openxr-sim",
+ "frames": 47451,
+ "seconds": 578.48,
+ "frames_per_s": 82.0,
+ "hands": {
+  "L": {
+   "frames": 47450,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 10.1181,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 47450,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 11.567,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 0.237,
+   "side": "L",
+   "who": "game",
+   "m": 2.752
+  },
+  {
+   "t": 0.237,
+   "side": "R",
+   "who": "game",
+   "m": 3.146
+  },
+  {
+   "t": 0.246,
+   "side": "L",
+   "who": "game",
+   "m": 7.382
+  },
+  {
+   "t": 0.246,
+   "side": "R",
+   "who": "game",
+   "m": 8.438
+  },
+  {
+   "t": 415.996,
+   "side": "L",
+   "who": "controller",
+   "m": 1.161
+  },
+  {
+   "t": 415.996,
+   "side": "R",
+   "who": "controller",
+   "m": 1.161
+  },
+  {
+   "t": 416.004,
+   "side": "L",
+   "who": "controller",
+   "m": 0.1
+  },
+  {
+   "t": 416.004,
+   "side": "R",
+   "who": "controller",
+   "m": 0.1
+  },
+  {
+   "t": 416.021,
+   "side": "L",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 416.021,
+   "side": "R",
+   "who": "controller",
+   "m": 0.063
+  },
+  {
+   "t": 416.032,
+   "side": "L",
+   "who": "controller",
+   "m": 0.115
+  },
+  {
+   "t": 416.032,
+   "side": "R",
+   "who": "controller",
+   "m": 0.115
+  },
+  {
+   "t": 416.058,
+   "side": "L",
+   "who": "controller",
+   "m": 0.093
+  },
+  {
+   "t": 416.058,
+   "side": "R",
+   "who": "controller",
+   "m": 0.093
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's hand jumped 4 times while the controller was calm; a controller jumped 10 times (tracking glitches).",
+ "file": "the-darkness-vr_20270102-172422.ghl"
+}
