@@ -1,0 +1,188 @@
+{
+ "game": "the-darkness-vr",
+ "runtime": "openxr-sim",
+ "frames": 48456,
+ "seconds": 1077.68,
+ "frames_per_s": 45.0,
+ "hands": {
+  "L": {
+   "frames": 48455,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 10.1192,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  },
+  "R": {
+   "frames": 48455,
+   "usual_m": 0.0,
+   "wander_p95_m": 0.0,
+   "wander_max_m": 11.568,
+   "lag_frames": 0,
+   "lag_ms": 0.0
+  }
+ },
+ "jumps": [
+  {
+   "t": 0.291,
+   "side": "L",
+   "who": "game",
+   "m": 7.485
+  },
+  {
+   "t": 0.291,
+   "side": "R",
+   "who": "game",
+   "m": 8.556
+  },
+  {
+   "t": 0.3,
+   "side": "L",
+   "who": "game",
+   "m": 2.65
+  },
+  {
+   "t": 0.3,
+   "side": "R",
+   "who": "game",
+   "m": 3.028
+  },
+  {
+   "t": 419.08,
+   "side": "L",
+   "who": "controller",
+   "m": 1.164
+  },
+  {
+   "t": 419.08,
+   "side": "R",
+   "who": "controller",
+   "m": 1.164
+  },
+  {
+   "t": 419.107,
+   "side": "L",
+   "who": "controller",
+   "m": 0.176
+  },
+  {
+   "t": 419.107,
+   "side": "R",
+   "who": "controller",
+   "m": 0.176
+  },
+  {
+   "t": 419.127,
+   "side": "L",
+   "who": "controller",
+   "m": 0.174
+  },
+  {
+   "t": 419.127,
+   "side": "R",
+   "who": "controller",
+   "m": 0.174
+  },
+  {
+   "t": 419.146,
+   "side": "L",
+   "who": "controller",
+   "m": 0.118
+  },
+  {
+   "t": 419.146,
+   "side": "R",
+   "who": "controller",
+   "m": 0.118
+  },
+  {
+   "t": 419.168,
+   "side": "L",
+   "who": "controller",
+   "m": 0.094
+  },
+  {
+   "t": 419.168,
+   "side": "R",
+   "who": "controller",
+   "m": 0.094
+  },
+  {
+   "t": 419.191,
+   "side": "L",
+   "who": "controller",
+   "m": 0.095
+  },
+  {
+   "t": 419.191,
+   "side": "R",
+   "who": "controller",
+   "m": 0.095
+  },
+  {
+   "t": 419.213,
+   "side": "L",
+   "who": "controller",
+   "m": 0.088
+  },
+  {
+   "t": 419.213,
+   "side": "R",
+   "who": "controller",
+   "m": 0.088
+  },
+  {
+   "t": 419.239,
+   "side": "L",
+   "who": "controller",
+   "m": 0.07
+  },
+  {
+   "t": 419.239,
+   "side": "R",
+   "who": "controller",
+   "m": 0.07
+  },
+  {
+   "t": 419.267,
+   "side": "L",
+   "who": "controller",
+   "m": 0.073
+  },
+  {
+   "t": 419.267,
+   "side": "R",
+   "who": "controller",
+   "m": 0.073
+  },
+  {
+   "t": 419.281,
+   "side": "L",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 419.281,
+   "side": "R",
+   "who": "controller",
+   "m": 0.065
+  },
+  {
+   "t": 837.302,
+   "side": "L",
+   "who": "controller",
+   "m": 0.381
+  },
+  {
+   "t": 837.302,
+   "side": "R",
+   "who": "controller",
+   "m": 0.381
+  }
+ ],
+ "tracking": [],
+ "attempts": [],
+ "quality": "good",
+ "verdict": "the game's hand jumped 4 times while the controller was calm; a controller jumped 22 times (tracking glitches).",
+ "file": "the-darkness-vr_20270102-160524.ghl"
+}
